@@ -1,4 +1,3 @@
-####ASM Code Generation
 The tree structure is looped through calling the getOpeningCode(), getBodyCode() and getClosingCode() methods to recursively generate the file.  
 ```
  def generateASM(block: Block) {
