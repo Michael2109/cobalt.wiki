@@ -1,4 +1,3 @@
-# Parsing
 Each line is looped through. A check is made to find what the line represents.  
 E.g "int x = 5" would be parsed as an integer definition. 
 If the line is parsed then it is tokenized. 
