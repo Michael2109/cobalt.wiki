@@ -1,1 +1,1 @@
-(wiki/ASM-Code-Generation)
+[](wiki/ASM-Code-Generation)
