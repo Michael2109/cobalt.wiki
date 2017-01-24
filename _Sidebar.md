@@ -2,11 +2,15 @@
 * [Home][home]
 * [Tokenization][tokenization]
 * [Parsing][parsing]
+* [Blocks][blocks]
 * [ASM Code Generation][asmCodeGeneration]
+* [Bytecode][bytecode]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization
 [parsing]: https://github.com/myproject/wiki/Parsing
+[blocks]: https://github.com/myproject/wiki/Blocks
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
+[bytecode]: https://github.com/myproject/wiki/Bytecode
 [usermanual]: https://github.com/myproject/wiki/User-manual
