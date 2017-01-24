@@ -1,6 +1,6 @@
-# My menu
+# JVM Compiler
 * [Home][home]
-* [Technical documentation][techdocs]
+* [Tokenization][tokenization]
 * [User manual][usermanual]
 
 [home]: https://github.com/myproject/wiki/Home
