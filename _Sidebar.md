@@ -7,7 +7,7 @@
 * [Bytecode][bytecode]
 * [User manual][usermanual]
 
-[home]: https://github.com/myproject/wiki/Home
+[home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization
 [parsing]: https://github.com/myproject/wiki/Parsing
 [blocks]: https://github.com/myproject/wiki/Blocks
