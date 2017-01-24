@@ -9,8 +9,8 @@
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization
-[parsing]: https://github.com/myproject/wiki/Parsing
-[blocks]: https://github.com/myproject/wiki/Blocks
+[parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
+[blocks]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
-[bytecode]: https://github.com/myproject/wiki/Bytecode
+[bytecode]: https://github.com/Michael2109/JVM-Compiler/wiki/Bytecode
 [usermanual]: https://github.com/myproject/wiki/User-manual
