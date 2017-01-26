@@ -1,5 +1,8 @@
+In lexical analysis, tokenization is the process of breaking a stream of text up into words, phrases, symbols, or other meaningful elements called tokens. The list of tokens becomes input for further processing such as parsing or text mining.
+
 The tokenizer takes a String and converts it into tokens depending on a set of rules. 
- 
+
+**Example regular expressions and their token enums**
 ```
 var tokenDatas = new ArrayList[TokenData]
 tokenDatas.add(new TokenData(Pattern.compile("^((-)?[0-9]+)"), TokenType.INTEGER_LITERAL))
