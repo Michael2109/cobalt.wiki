@@ -5,6 +5,7 @@
 * [Blocks][blocks]
 * [ASM Code Generation][asmCodeGeneration]
 * [Bytecode][bytecode]
+* [Symbol Table][symbolTable]
 * [User manual][usermanual]
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
@@ -13,4 +14,5 @@
 [blocks]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
 [bytecode]: https://github.com/Michael2109/JVM-Compiler/wiki/Bytecode
+[symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
 [usermanual]: https://github.com/myproject/wiki/User-manual
