@@ -9,7 +9,7 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
-[tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization
+[tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
 [blocks]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
