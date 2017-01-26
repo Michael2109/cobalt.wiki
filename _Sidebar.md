@@ -7,6 +7,7 @@
 * [Bytecode][bytecode]
 * [Symbol Table][symbolTable]
 * [Tree Structure][treeStructure]
+* [ASM Type][asmType]
 * [User manual][usermanual]
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
@@ -16,5 +17,6 @@
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
 [bytecode]: https://github.com/Michael2109/JVM-Compiler/wiki/Bytecode
 [symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
+[asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
 [usermanual]: https://github.com/myproject/wiki/User-manual
