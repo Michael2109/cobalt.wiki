@@ -4,7 +4,7 @@ Parsing, syntax analysis or syntactic analysis is the process of analysing a str
 Each line is looped through. A check is made to find what the line represents.  
 E.g "int x = 5" would be parsed as an integer definition. 
 If the line is parsed then it is tokenized. 
-After being split into the tokens the tokens are traversed through to get the relevant information. 
+After being split into the tokens the tokens are traversed through to get the relevant information and a new block is created. 
 
 ```
 class IntegerParser extends Parser[IntegerBlock] {
