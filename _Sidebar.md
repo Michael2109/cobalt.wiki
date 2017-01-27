@@ -1,5 +1,6 @@
 # JVM Compiler
 * [Home][home]
+* [Features To Add][featuresToAdd]
 * [Tokenization][tokenization]
 * [Parsing][parsing]
 * [Blocks][blocks]
@@ -11,6 +12,7 @@
 * [User manual][usermanual]
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
+[featuresToAdd]: https://github.com/Michael2109/JVM-Compiler/wiki/Features-To-Add
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
 [blocks]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
