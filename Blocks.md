@@ -6,51 +6,26 @@ E.g. An IntegerParser creates an IntegerBlock. If the IntegerParser finds an int
 A block uses the arguments input from the parser to generate the ASM code.  
 A getOpeningCode(), getBodyCode() and getClosingCode() method is in each Block. This is called when the code is looped through to generate the ASM code.  
 ```
+class IntegerBlock(var superBlockInit: Block, var name: String, var value: String) extends Block(superBlockInit, false, true) {
 
-class IntegerBlock(var superBlock: Block, var name: String, var value: String) extends Block(superBlock, false, true) {
-  private var `type`: String = "int"
+  def init() {}
 
-  def init() {
-  }
+  def getName: String = name
 
-  def getName: String = {
-    return name
-  }
+  def getValue: String = value
 
-  def setName(name: String) {
-    this.name = name
-  }
-
-  def getValue: String = {
-    return value
-  }
-
-  def setValue(value: String) {
-    this.value = value
-  }
-
-  def getType: String = {
-    return `type`
-  }
-
-  def setType(`type`: String) {
-    this.`type` = `type`
-  }
+  def getType: String = "int"
 
   def getOpeningCode: String = {
-    return ""
-  }
-
-  def getBodyCode: String = {
-    return "mv.visitLdcInsn(" + value + ");\n" + "mv.visitVarInsn(ISTORE," + getId + ");\n"
+    return ASMGenerator.getInstance.visitLdcInsn(value) +
+      ASMGenerator.getInstance.visitVarInsn(id)
   }
 
   def getClosingCode: String = {
     return ""
   }
 
-  override def toString: String = {
-    return "int: " + name + " = " + value
-  }
+  override def toString: String = "int: " + name + " = " + value
+
 }
 ```
