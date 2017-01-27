@@ -5,7 +5,7 @@ E.g. An IntegerParser creates an IntegerBlock. If the IntegerParser finds an int
 
 A block uses the arguments input from the parser to generate the ASM code.  
 A getOpeningCode(), getBodyCode() and getClosingCode() method is in each Block. This is called when the code is looped through to generate the ASM code.  
-```
+```scala
 class IntegerBlock(var superBlockInit: Block, var name: String, var value: String) extends Block(superBlockInit, false, true) {
 
   def init() {}
