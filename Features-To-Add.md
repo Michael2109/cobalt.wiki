@@ -4,5 +4,5 @@
 
 **if statements**
 ```
-if(0 < x < 10)
+if(0 < x < 10):
 ```
