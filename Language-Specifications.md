@@ -44,10 +44,18 @@ if(statement):
 ```
 while(statement):
 ```
+### Main Features
+Object Oriented
+Functional
+Immutable
 
 ### Functional Features
 Lambdas
-
+Closures
+Higher order functions
+Pattern matching
+Case classes
+Type inference
 
 ### Extra Features
 
