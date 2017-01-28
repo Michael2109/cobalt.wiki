@@ -28,11 +28,11 @@ double d = 20.0
 
 **Operations**
 ```
-i = 50
-i += 10
-i -= 20
-i *= 30
-i /= 40
+i = 50   
+i += 10   
+i -= 20   
+i *= 30   
+i /= 40   
 ```
 
 **If Statement**
@@ -45,21 +45,21 @@ if(statement):
 while(statement):
 ```
 ### Main Features
-Object Oriented
-Functional
-Immutable
+Object Oriented   
+Functional   
+Immutable   
 
 ### Functional Features
-Lambdas
-Closures
-Higher order functions
-Pattern matching
-Case classes
-Type inference
+Lambdas   
+Closures   
+Higher order functions   
+Pattern matching   
+Case classes   
+Type inference   
 
 ### Extra Features
 
-**Ifs from multiple comparisons**
+**Ifs from multiple comparisons**  
 ```
 if(5 < x < 10):
 ```
