@@ -10,6 +10,7 @@
 * [Tree Structure][treeStructure]
 * [ASM Type][asmType]
 * [User manual][usermanual]
+* [Example Code][exampleCode]
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
@@ -22,3 +23,4 @@
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
 [usermanual]: https://github.com/myproject/wiki/User-manual
+[exampleCode]: https://github.com/myproject/wiki/Example-Code
