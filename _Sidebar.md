@@ -22,5 +22,5 @@
 [symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
-[usermanual]: https://github.com/myproject/wiki/User-manual
-[exampleCode]: https://github.com/myproject/wiki/Example-Code
+[usermanual]: https://github.com/Michael2109/JVM-Compiler/wiki/User-Manual
+[exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
