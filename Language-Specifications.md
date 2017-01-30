@@ -1,29 +1,29 @@
 **Package**
 ```
-package dir.subDir
+package <Directory>.<Sub Directory>
 ```
 
 **Imports**
 ```
-import dir.subDir.className
+import <Directory>.<Sub Directory>.<Class Name>
 ```
 
 **Class Definition**
 ```
-class ExampleClass:
+class ExampleClass(param: <DataType>) extends <ParentClass> implements <Interface>,<Interface>:
 ```
 
 **Method Definition**
 ```
-<DataType> exampleMethod(int exampleParam):
+exampleMethod(param : <DataType>):<DataType>:
 ```
 
 **Primitives**
 ```
-int i = 10
-long l = 20
-float f = 30f
-double d = 20.0
+val i : int = 10
+val l : long = 20
+val f : float = 30f
+val d : double = 20.0
 ```
 
 **Operations**
@@ -44,6 +44,12 @@ if(statement):
 ```
 while(statement):
 ```
+
+**For Loop**
+```
+for(var i = 0; i < max; i++):
+```
+
 ### Main Features
 Object Oriented   
 Functional   
@@ -63,5 +69,9 @@ Type inference
 ```
 if(5 < x < 10):
 ```
+
+**Operator Overloading**
+Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
+
 
 
