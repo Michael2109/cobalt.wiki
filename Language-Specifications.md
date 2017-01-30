@@ -13,7 +13,7 @@ Readability
 Parallel processing   
 Simplistic syntax for asynchronous processing by using multithreading    
 Java like performance   
-
+Secure
 
 ### Extra Features
 
@@ -24,10 +24,8 @@ if(5 < x < 10):
 
 **Operator Overloading**  
 Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
-
-
-
-
+   
+    
 ##Syntax##   
 
 **Package**
