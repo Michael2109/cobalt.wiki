@@ -40,7 +40,7 @@ i /= 40
 if(statement):
 ```
 
-**while loop**
+**while Loop**
 ```
 while(statement):
 ```
@@ -54,8 +54,6 @@ for(var i = 0; i < max; i++):
 Object Oriented   
 Functional   
 Immutable   
-
-### Functional Features
 Lambdas   
 Closures   
 Higher order functions   
