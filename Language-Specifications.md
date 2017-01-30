@@ -10,7 +10,7 @@ import <Directory>.<Sub Directory>.<Class Name>
 
 **Class Definition**
 ```
-class ExampleClass(param: <DataType>) extends <ParentClass> implements <Interface>,<Interface>:
+class ExampleClass(param: <DataType>) extends <ParentClass> implements <Interface>:
 ```
 
 **Method Definition**
