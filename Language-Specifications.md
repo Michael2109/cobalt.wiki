@@ -70,7 +70,7 @@ Type inference
 if(5 < x < 10):
 ```
 
-**Operator Overloading**
+**Operator Overloading**  
 Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
 
 
