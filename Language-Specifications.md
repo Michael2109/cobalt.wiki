@@ -1,3 +1,35 @@
+### Main Features
+Object Oriented   
+Functional   
+Immutable   
+Lambdas   
+Closures   
+Higher order functions   
+Pattern matching    
+Case classes     
+Type inference      
+Work with all Java libraries seamlessly    
+Readability   
+Parallel processing   
+Simplistic syntax for asynchronous processing by using multithreading    
+Java like performance   
+
+
+### Extra Features
+
+**Ifs from multiple comparisons**  
+```
+if(5 < x < 10):
+```
+
+**Operator Overloading**  
+Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
+
+
+
+
+##Syntax##   
+
 **Package**
 ```
 package <Directory>.<Sub Directory>
@@ -49,27 +81,4 @@ while(statement):
 ```
 for(var i = 0; i < max; i++):
 ```
-
-### Main Features
-Object Oriented   
-Functional   
-Immutable   
-Lambdas   
-Closures   
-Higher order functions   
-Pattern matching   
-Case classes   
-Type inference   
-
-### Extra Features
-
-**Ifs from multiple comparisons**  
-```
-if(5 < x < 10):
-```
-
-**Operator Overloading**  
-Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
-
-
 
