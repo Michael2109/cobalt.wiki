@@ -8,11 +8,9 @@ Higher order functions
 Pattern matching    
 Case classes     
 Type inference      
-Work with all Java libraries seamlessly    
-Readability   
+Work with all Java libraries seamlessly      
 Parallel processing   
-Simplistic syntax for asynchronous processing by using multithreading    
-Java like performance   
+Simplistic multi-threading    
 Secure
 
 ### Extra Features
