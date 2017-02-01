@@ -2,8 +2,9 @@ Welcome to the Cobalt project. Here's a list of the main aspects we are aiming f
 
 ### Main Features
 Object Oriented   
-Functional   
-Immutable   
+Functional  
+Open type system 
+Focuses on immutability
 Lambdas   
 Closures   
 Higher order functions   
