@@ -1,3 +1,5 @@
+Currently in the process of updating the wiki. Refer to the main page  for up to date features. 
+
 Welcome to the Cobalt project. Here's a list of the main aspects we are aiming for. All features are subject to changing.   
 
 ### Main Features
