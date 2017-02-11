@@ -56,5 +56,12 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
 As the code is looped through line by line a block structure is created. A block contains a reference to its parent and a list of sub blocks depending on whether it contains nested blocks within it. E.g. A while loop block would have anything defined inside it as a sub block.   
 Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The resulting string is written to a file. 
 ```
+def getOpeningCode: String = {
+  asm.visitLdcInsn("new Integer(" + value + ")") +
+    asm.visitVarInsn("ISTORE", id)
+}
 
+def getClosingCode: String = {
+  ""
+}
 ```
