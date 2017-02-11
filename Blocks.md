@@ -17,12 +17,12 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
   def getType: String = "int"
 
   def getOpeningCode: String = {
-    return ASMGenerator.getInstance.visitLdcInsn(value) +
+    ASMGenerator.getInstance.visitLdcInsn(value) +
       ASMGenerator.getInstance.visitVarInsn(id)
   }
 
   def getClosingCode: String = {
-    return ""
+    ""
   }
 
   override def toString: String = "int: " + name + " = " + value
