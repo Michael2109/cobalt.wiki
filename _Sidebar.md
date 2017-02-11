@@ -1,8 +1,8 @@
 # JVM Compiler
 * [Home][home]
 * [Language Specifications][languageSpecifications]
-* [Tokenization][tokenization]
 * [Parsing][parsing]
+* [Tokenization][tokenization]
 * [Blocks][blocks]
 * [ASM Code Generation][asmCodeGeneration]
 * [Bytecode][bytecode]
