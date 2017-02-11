@@ -1,5 +1,4 @@
-Welcome to the Cobalt project. Here's a list of the main aspects we are aiming for. All features are subject to changing.   
-
+Welcome to the Cobalt project. Here's a brief overview for how it works.
 ##Brief Overview
 The compiler is made of 4 main sections. This structure should allow for expansion in any direction.  
 
