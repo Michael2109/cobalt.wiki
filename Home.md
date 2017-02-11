@@ -1,86 +1,61 @@
-Currently in the process of updating the wiki. Refer to the main page  for up to date features. 
-
 Welcome to the Cobalt project. Here's a list of the main aspects we are aiming for. All features are subject to changing.   
 
-### Main Features
-Object Oriented   
-Functional  
-Open type system 
-Focuses on immutability
-Lambdas   
-Closures   
-Higher order functions   
-Pattern matching    
-Case classes     
-Type inference      
-Work with all Java libraries seamlessly      
-Parallel processing   
-Simplistic multi-threading    
-Secure
+##Brief Overview
+The compiler is made of 4 main sections. This structure should allow for expansion in any direction.  
 
-### Extra Features
-
-**Ifs from multiple comparisons**  
+###Parsing
+Parsing is first done using regular expressions to decide what a string represents.  
+E.g. Regular expression for defining an primitive integer. 
 ```
-if(5 < x < 10):
+"var[ ]+[a-zA-Z][a-zA-Z0-9]*[ ]*:int[ ]*[=][ ]*[0-9]+[ ]*"
 ```
 
-**Operator Overloading**  
-Operator overloading could be a useful feature as in C++ to add values to other objects instead of primitives. 
-   
-    
-##Syntax##   
-
-**Package**
+###Tokenization  
+When parsing has decided what the string represents it then tokenizes it. This is splitting a string into tokens. The tokens can then be iterated through to get the value and the type.
 ```
-package <Directory>.<Sub Directory>
-```
-
-**Imports**
-```
-import <Directory>.<Sub Directory>.<Class Name>
+val tokenizer = new Tokenizer(line)
+tokenizer.nextToken // skip "var"
+val name: String = tokenizer.nextToken.token
+tokenizer.nextToken // skip ":"
+tokenizer.nextToken // skip "int"
+tokenizer.nextToken // skip "="
+val value: String = tokenizer.nextToken.token
+val block = new IntegerBlock(superBlock, name, value)
 ```
 
-**Class Definition**
+###Blocks  
+When the string is tokenized a new block is created with the relevant information used as arguments. The generated block stores all information required to generate byte code. 
 ```
-class ExampleClass(param: <DataType>) extends <ParentClass> implements <Interface>:
+package compiler.block.primitives
+
+import compiler.block.Block
+
+class IntegerBlock(var superBlockInit: Block, var name: String, var value: String) extends Block(superBlockInit, false, true) {
+
+  def init() {}
+
+  def getName: String = name
+
+  def getValue: String = value
+
+  def getType: String = "int"
+
+  def getOpeningCode: String = {
+    asm.visitLdcInsn("new Integer(" + value + ")") +
+      asm.visitVarInsn("ISTORE", id)
+  }
+
+  def getClosingCode: String = {
+    ""
+  }
+
+  override def toString: String = "int: " + name + " = " + value
+
+}
+```
+###Bytecode generation
+As the code is looped through line by line a block structure is created. A block contains a reference to its parent and a list of sub blocks depending on whether it contains nested blocks within it. E.g. A while loop block would have anything defined inside it as a sub block.   
+Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The resulting string is written to a file. 
 ```
 
-**Method Definition**
 ```
-exampleMethod(param : <DataType>):<DataType>:
-```
-
-**Primitives**
-```
-val i : int = 10
-val l : long = 20
-val f : float = 30f
-val d : double = 20.0
-```
-
-**Operations**
-```
-i = 50   
-i += 10   
-i -= 20   
-i *= 30   
-i /= 40   
-```
-
-**If Statement**
-```
-if(statement):
-```
-
-**while Loop**
-```
-while(statement):
-```
-
-**For Loop**
-```
-for(var i = 0; i < max; i++):
-```
-
-Asynchronous programming
