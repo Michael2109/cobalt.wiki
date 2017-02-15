@@ -19,21 +19,27 @@
 * [Example Code][exampleCode]  
   
 ##Language Specification
-* [Lexical Syntax][lexicalSyntax]  
-* [Identifiers, Names and Scopes][identifiersNamesAndScopes]  
-* [Types][types]  
-* [Basic Declarations and Definitions][basicDeclarationsAndDefinitions]  
+####Basic Features
+* [Comments and Documentation][commentsAndDocumentation]  
+* [Strings][strings]  
+* [Printing][printing]  
+* [Variables][variables]  
 * [Classes and Objects][classesAndObjects]  
-* [Expressions][expressions]  
-* [Implicits][implicits]  
-* [Pattern Matching][patternMatching]  
-* [Top-Level Definitions][topLevelDefinitions]  
-* [XML][xml]  
-* [Annotations][annotations]  
-* [Standard Library][standardLibrary]  
-* [Syntax Summary][syntaxSummary]  
-* [References][references]  
-* [Changelog][changelog]  
+* [Constructors][constructors]  
+* [Methods][methods]  
+* [Method Calls][methodCalls]  
+* [Modifiers][modifiers]  
+* [Operators][operators]  
+* [If Statement][ifStatements]  
+* [While Loop][whileLoop]  
+* [Do While Loop][doWhileLoop]  
+* [For Loop][forLoop]  
+* [For Each][forEach]  
+* [Try, Catch, Finally][tryCatchFinally]  
+* [Package][package]  
+* [Imports][imports] 
+ 
+####Functional Features
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
