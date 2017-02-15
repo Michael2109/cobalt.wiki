@@ -58,7 +58,7 @@
 [patternMatching]: https://github.com/Michael2109/JVM-Compiler/wiki/patternMatching
 [topLevelDefinitions]: https://github.com/Michael2109/JVM-Compiler/wiki/topLevelDefinitions
 [xml]: https://github.com/Michael2109/JVM-Compiler/wiki/xml
-[annotions]: https://github.com/Michael2109/JVM-Compiler/wiki/annotations
+[annotations]: https://github.com/Michael2109/JVM-Compiler/wiki/annotations
 [standardLibrary]: https://github.com/Michael2109/JVM-Compiler/wiki/standardLibrary
 [syntaxSummary]: https://github.com/Michael2109/JVM-Compiler/wiki/syntaxSummary
 [references]: https://github.com/Michael2109/JVM-Compiler/wiki/references
