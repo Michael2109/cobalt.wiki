@@ -11,7 +11,7 @@
 * [ASM Type][asmType]
 * [User manual][usermanual]
 * [Example Code][exampleCode]
-* Language Specification
+Language Specification
 
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
