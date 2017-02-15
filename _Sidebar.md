@@ -20,7 +20,7 @@
   
 ##Language Specification
 * [Lexical Syntax][lexicalSyntax]  
-* [Identifiers, Names and Scopes][identifiersNamesAndScops]  
+* [Identifiers, Names and Scopes][identifiersNamesAndScopes]  
 * [Types][types]  
 * [Basic Declarations and Definitions][basicDeclarationsAndDefinitions]  
 * [Classes and Objects][classesAndObjects]  
