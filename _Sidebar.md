@@ -20,7 +20,7 @@
   
 ##Language Specification
 ####Basic Features
-* [Package][package]  
+* [Package]https://github.com/Michael2109/JVM-Compiler/wiki/package
 * [Imports][imports] 
 * [Comments and Documentation][commentsAndDocumentation]  
 * [Strings][strings]  
@@ -65,7 +65,6 @@
 [usermanual]: https://github.com/Michael2109/JVM-Compiler/wiki/User-Manual
 [exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
 
-[package]: https://github.com/Michael2109/JVM-Compiler/wiki/package
 [imports]: https://github.com/Michael2109/JVM-Compiler/wiki/imports
 [commentsAndDocumentation]: https://github.com/Michael2109/JVM-Compiler/wiki/commentsAndDocumentation
 [strings]: https://github.com/Michael2109/JVM-Compiler/wiki/strings
