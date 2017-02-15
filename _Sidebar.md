@@ -20,8 +20,9 @@
   
 ##Language Specification
 * [Lexical Syntax][lexicalSyntax]  
-* [Example Code][exampleCode]  
-* [Example Code][exampleCode]  
+* [Identifiers, Names and Scopes][identifiersNamesAndScops]  
+* [Types][types]  
+* [Basic Declarations and Definitions][exampleCode]  
 * [Example Code][exampleCode]  
 * [Example Code][exampleCode]  
 * [Example Code][exampleCode]  
