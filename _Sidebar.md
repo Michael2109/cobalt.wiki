@@ -19,7 +19,20 @@
 * [Example Code][exampleCode]  
   
 ##Language Specification
-
+* [Lexical Syntax][lexicalSyntax]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
+* [Example Code][exampleCode]  
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
