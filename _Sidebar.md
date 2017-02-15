@@ -20,7 +20,7 @@
   
 ##Language Specification
 ####Basic Features
-* [Package]https://github.com/Michael2109/JVM-Compiler/wiki/package
+* [Package]: https://github.com/Michael2109/JVM-Compiler/wiki/package
 * [Imports][imports] 
 * [Comments and Documentation][commentsAndDocumentation]  
 * [Strings][strings]  
