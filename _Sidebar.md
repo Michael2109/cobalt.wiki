@@ -20,6 +20,8 @@
   
 ##Language Specification
 ####Basic Features
+* [Package][package]  
+* [Imports][imports] 
 * [Comments and Documentation][commentsAndDocumentation]  
 * [Strings][strings]  
 * [Printing][printing]  
@@ -31,15 +33,24 @@
 * [Modifiers][modifiers]  
 * [Operators][operators]  
 * [If Statement][ifStatements]  
+* [Switch Statement][switchStatement]  
 * [While Loop][whileLoop]  
 * [Do While Loop][doWhileLoop]  
 * [For Loop][forLoop]  
 * [For Each][forEach]  
 * [Try, Catch, Finally][tryCatchFinally]  
-* [Package][package]  
-* [Imports][imports] 
+* [Type Of][typeOf]  
+* [Asynchronous Multi-threading][asynchronousMultithreading]  
+* [XML and JSON][xmlAndJSON] 
  
 ####Functional Features
+* [Partial Application][partialApplication]  
+* [Closures][closures]  
+* [Anonymous Functions][anonymousFunctions]  
+* [Fat Arrows][fatArrows]  
+
+####Undecided Features
+* [Structures][structures]  
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
