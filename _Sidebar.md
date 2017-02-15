@@ -9,9 +9,10 @@
 * [Symbol Table][symbolTable]
 * [Tree Structure][treeStructure]
 * [ASM Type][asmType]
-* [Statements][statements]
 * [User manual][usermanual]
 * [Example Code][exampleCode]
+* Language Specification
+
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
@@ -23,6 +24,5 @@
 [symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
-[statements]: https://github.com/Michael2109/JVM-Compiler/wiki/Statements
 [usermanual]: https://github.com/Michael2109/JVM-Compiler/wiki/User-Manual
 [exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
