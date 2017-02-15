@@ -1,4 +1,6 @@
-# JVM Compiler
+#Contents
+
+##How it works
 * [Home][home]
 * [Language Specifications][languageSpecifications]
 * [Parsing][parsing]
@@ -9,9 +11,14 @@
 * [Symbol Table][symbolTable]
 * [Tree Structure][treeStructure]
 * [ASM Type][asmType]
+  
+##Running the application  
 * [User manual][usermanual]
-* [Example Code][exampleCode]
-Language Specification
+
+##Example code  
+* [Example Code][exampleCode]  
+  
+##Language Specification
 
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
