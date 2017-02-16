@@ -1,6 +1,6 @@
 Welcome to the Cobalt project. Here's a brief overview for how it works.
 ##Brief Overview
-The compiler is made of 4 main sections. This structure should allow for expansion in any direction.  
+The compiler is made of four main sections. This structure should allow for expansion in any direction.  
 
 ###Parsing
 Parsing is first done using regular expressions to decide what a string represents.  
