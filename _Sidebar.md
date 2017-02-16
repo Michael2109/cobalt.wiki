@@ -12,7 +12,7 @@
 * [ASM Type][asmType]
   
 ##Running the application  
-* [Setup][setup]
+* [Getting Started][gettingStarted]
 
 ##Example code  
 * [Example Code][exampleCode]  
@@ -60,7 +60,7 @@
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
 
-[setup]: https://github.com/Michael2109/JVM-Compiler/wiki/setup
+[gettingStarted]: https://github.com/Michael2109/JVM-Compiler/wiki/Getting Started
 
 [exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
 
