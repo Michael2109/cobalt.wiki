@@ -28,11 +28,3 @@ val example:Map<String,Integer> = ("One"->1, "two"->2,
 ```
 ###Reflection
 Allow finding of types at runtime.
-###Structures
-Gets placed on the stack to increase performance.  
-Allows for creating objects as though they are built in types.
-```
-struct ExampleStruct:
-    exampleString:String
-    exampleInt:int
-```
