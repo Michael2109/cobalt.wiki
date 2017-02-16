@@ -28,6 +28,10 @@ def methodName(x : int = 5):
     // doSomething
     // returns this
 ```
+###Object Definition#
+```
+val example:MyClass = new MyClass()
+```
 ###Method calls
 Methods with no parameters don't require parenthesis
 ```
