@@ -1,0 +1,35 @@
+### Class Definitions
+The constructor is anything within the class but outside of other methods. Otherwise constructors can be overloaded.   
+Constructors can have default values.
+```
+class MyClass:
+    
+    a, b:int
+    
+    // Constructor
+    MyClass() : this(42)
+        print("Constructor")
+    
+    // Overloading a constructor
+    MyClass(a:int = 5, b:int = 10):
+        this.a = a  //a = 42
+        this.b = b  // b = 10
+```
+
+###Method definition
+Methods can have default values.
+```
+def methodName(x : int = 5) <- void:
+    // doSomething
+```
+```
+def methodName(x : int = 5):
+    // doSomething
+    //returns this
+```
+###Method calls
+Methods with no parameters don't require parenthesis
+```
+obj.methodName       // No Parameters
+obj.methodName(5)    // int parameter
+```
