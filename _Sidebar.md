@@ -12,7 +12,7 @@
 * [ASM Type][asmType]
   
 ##Running the application  
-* [User manual][usermanual]
+* [Setup][setup]
 
 ##Example code  
 * [Example Code][exampleCode]  
@@ -61,7 +61,9 @@
 [symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
-[usermanual]: https://github.com/Michael2109/JVM-Compiler/wiki/User-Manual
+
+[setup]: https://github.com/Michael2109/JVM-Compiler/wiki/setup
+
 [exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
 
 [package]: https://github.com/Michael2109/JVM-Compiler/wiki/package
