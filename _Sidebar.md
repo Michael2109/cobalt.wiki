@@ -2,7 +2,6 @@
 
 ##How it works
 * [Home][home]
-* [Language Specifications][languageSpecifications]
 * [Parsing][parsing]
 * [Tokenization][tokenization]
 * [Blocks][blocks]
