@@ -13,22 +13,6 @@ are treated
 as one
 '''
 ```
-###Special Characters
-To ascape special characters use "\"   
-```
-"\"Something\""
-```
-| Escape Sequence | Character        |
-| --------------- |:----------------:|
-| \t              | Tabulation       |
-| \b              | Backspace        |
-| \n              | Newline          |
-| \r              | Carriage Return  |
-| \f              | Formfeed         |
-| \\              | Backslash        |
-| \'              | Single Quote     |
-| \"              | Double Quote     |
-
 ###Double quoted String  
 ```
 "This is a double quoted String"  
@@ -50,3 +34,18 @@ Useful for regular expressions instead of having to escape single or double quot
 ```
 var example:String = /Example String/
 ```
+###Special Characters
+To ascape special characters use "\"   
+```
+"\"Something\""
+```
+| Escape Sequence | Character        |
+| --------------- |:----------------:|
+| \t              | Tabulation       |
+| \b              | Backspace        |
+| \n              | Newline          |
+| \r              | Carriage Return  |
+| \f              | Formfeed         |
+| \\              | Backslash        |
+| \'              | Single Quote     |
+| \"              | Double Quote     |
