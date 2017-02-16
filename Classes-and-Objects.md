@@ -22,10 +22,11 @@ Methods can have default values.
 def methodName(x : int = 5) <- void:
     // doSomething
 ```
+Methods automatically return "this" if no type is entered. This would be useful for builders as a reference to the class is always returned. 
 ```
 def methodName(x : int = 5):
     // doSomething
-    //returns this
+    // returns this
 ```
 ###Method calls
 Methods with no parameters don't require parenthesis
