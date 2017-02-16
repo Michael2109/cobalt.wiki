@@ -1,3 +1,7 @@
+###Double quoted String  
+```
+"This is a double quoted String"  
+```
 ###Triple single quoted String (To be discussed)
 Instead of having to separate a String out like so
 ```
@@ -12,10 +16,6 @@ Multiple lines
 are treated 
 as one
 '''
-```
-###Double quoted String  
-```
-"This is a double quoted String"  
 ```
 ###String interpolation   
 To make the code more readable and require less typing variables could be included inside the string and the compiler do all of the work.    
