@@ -60,7 +60,7 @@
 [asmType]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Type
 [treeStructure]: https://github.com/Michael2109/JVM-Compiler/wiki/Tree-Structure
 
-[gettingStarted]: https://github.com/Michael2109/JVM-Compiler/wiki/Getting Started
+[gettingStarted]: https://github.com/Michael2109/JVM-Compiler/wiki/Getting-Started
 
 [exampleCode]: https://github.com/Michael2109/JVM-Compiler/wiki/Example-Code
 
