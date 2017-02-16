@@ -28,7 +28,7 @@ def methodName(x : int = 5):
     // doSomething
     // returns this
 ```
-###Object Definition#
+###Create an instance of an object
 ```
 val example:MyClass = new MyClass()
 ```
