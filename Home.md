@@ -1,4 +1,4 @@
-Welcome to the Cobalt project. Here's a brief overview for how it works.
+Welcome to the Cobalt project.
 ##Brief Overview
 The compiler is made of four main sections. This structure should allow for expansion in any direction.  
 
