@@ -26,3 +26,13 @@ Indentation is ignored  if the map extends past multiple lines.
 val example:Map<String,Integer> = ("One"->1, "two"->2,
                                    "three"->3, "four"->4)
 ```
+###Reflection
+Allow finding of types at runtime.
+###Structures
+Gets placed on the stack to increase performance.  
+Allows for creating objects as though they are built in types.
+```
+struct ExampleStruct:
+    exampleString:String
+    exampleInt:int
+```
