@@ -1,6 +1,6 @@
 #Contents
 
-* [Why create Cobalt][whyCreateCobalt]
+* [Overview][overview]
 
 ##How it works
 * [Home][home]
@@ -51,7 +51,7 @@
 ####Undecided Features
 * [Structures][structures]  
 
-[whyCreateCobalt]: https://github.com/Michael2109/JVM-Compiler/wiki/Why-Create-Cobalt
+[overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Overview
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
