@@ -65,3 +65,17 @@ def getClosingCode: String = {
   ""
 }
 ```
+**UPDATE**
+Blocks will continue to have the "getOpeningCode()" and "getClosingCode()" methods. Instead of defining each line of the returned string in these methods the block will contain a "Generator" instance. This class will contain methods to generate the ASM code to abstract out the code.  
+```
+// Generator Instance - (Defined in the AbstractBlock class)
+val generator:AbstractGenerator = new IntegerGen()
+
+def getOpeningCode: String = {
+  generator.getCode()
+}
+
+def getClosingCode: String = {
+  ""
+}
+```
