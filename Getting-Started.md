@@ -8,11 +8,10 @@ Select Gradle on the right panel.
 Press the refresh all Gradle projects button.  
 
 ##Running the application. 
-As program arguments you need the input file and the output file location. Remove the file extension like so.   
-The input file needs to be a .mlg file.  
-The output file generated should be placed in "build/classes/main/asm/fileName".
+As program arguments you need an input folder, output folder and bytecode build folder. a
+The arguments are as specified:
 ```
-"language\MyCode" "src\main\java\asm\MyCode"
+"cobalt_source" "cobalt_asm" "cobalt_build"
 ```
 Run the "Runtime.java" file to execute the application. (Currently converting Runtime.java to Runtime.scala)
 
