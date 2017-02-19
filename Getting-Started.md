@@ -8,7 +8,7 @@ Select Gradle on the right panel.
 Press the refresh all Gradle projects button.  
 
 ##Running the application. 
-As program arguments you need an input folder, output folder and bytecode build folder. a
+As program arguments you need an input folder, output folder and bytecode build folder.   
 The arguments are as specified:
 ```
 "cobalt_source" "cobalt_asm" "cobalt_build"
