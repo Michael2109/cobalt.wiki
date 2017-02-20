@@ -45,6 +45,7 @@
 * [For Loop][forLoop]  
 * [For Each][forEach]  
 * [Try, Catch, Finally][tryCatchFinally]  
+* [Casting][casting]  
 * [Type Of][typeOf]  
 * [Asynchronous Multi-threading][asynchronousMultithreading]  
 * [XML and JSON][xmlAndJSON] 
@@ -102,6 +103,7 @@
 [forLoop]: https://github.com/Michael2109/JVM-Compiler/wiki/For-Loop
 [forEach]: https://github.com/Michael2109/JVM-Compiler/wiki/For-Each
 [tryCatchFinally]: https://github.com/Michael2109/JVM-Compiler/wiki/Try-Catch-Finally
+[casting]: https://github.com/Michael2109/JVM-Compiler/wiki/Casting
 [typeOf]: https://github.com/Michael2109/JVM-Compiler/wiki/Type-Of
 [asynchronousMultithreading]: https://github.com/Michael2109/JVM-Compiler/wiki/Asynchonous-Multithreading
 [xmlAndJSON]: https://github.com/Michael2109/JVM-Compiler/wiki/XML-and-JSON
