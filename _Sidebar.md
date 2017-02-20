@@ -2,6 +2,9 @@
 
 * [Overview][overview]
 
+##Project Plan  
+* [Project Plan][projectPlan]
+
 ##How it works
 * [Home][home]
 * [Parsing][parsing]
@@ -52,6 +55,8 @@
 * [Structures][structures]  
 
 [overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Overview
+
+[projectPlan]: https://github.com/Michael2109/JVM-Compiler/wiki/Project-Plan
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
