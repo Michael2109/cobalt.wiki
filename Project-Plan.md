@@ -1,4 +1,4 @@
-#Project Scope
+#Project Plan
 
 Cobalt is an object oriented and functional language that runs on the JVM.
 
@@ -18,4 +18,25 @@ The target is to create a language that is highly scalable, readable and thread 
 
 ###Possible Features
 * Primitives are wrapper classes  
-* Operator overloading
+* Operator overloading  
+
+#Iterations   
+Each iteration stage requires a "frozen" state after completion to ensure the code is up to a good standard before progressing.  
+
+###Iteration 1  
+All basic non-functional programming features.  
+
+###Iteration 2  
+Advanced parsing to throw errors if any code is incorrect.  
+
+###Iteration 3  
+Define language specific types for high immutability.  
+E.g. Immutable types such as Scala's "List"  
+
+###Iteration 3  
+Functional language features.  
+
+###Iteration 4  
+Add support for reading of other file types as objects.  
+
+
