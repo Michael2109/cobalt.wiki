@@ -33,10 +33,10 @@ Advanced parsing to throw errors if any code is incorrect.
 Define language specific types for high immutability.  
 E.g. Immutable types such as Scala's "List"  
 
-###Iteration 3  
+###Iteration 4  
 Functional language features.  
 
-###Iteration 4  
+###Iteration 5  
 Add support for reading of other file types as objects.  
 
 
