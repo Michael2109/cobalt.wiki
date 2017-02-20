@@ -8,7 +8,7 @@ The target is to create a language that is highly scalable, readable and thread 
 Each iteration stage requires a "frozen" state after completion to ensure the code is up to a good standard before progressing.  
 
 ###Iteration 1  
-All basic non-functional programming features.  
+All non-functional core language features.  
 
 ###Iteration 2  
 Advanced parsing to throw errors if any code is incorrect.  
