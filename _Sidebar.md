@@ -1,6 +1,7 @@
 #Contents
 
 * [Overview][overview]
+* [What makes Cobalt unique][whatMakesCobaltUnique]
 
 ##Project Plan  
 * [Project Plan][projectPlan]
@@ -61,6 +62,7 @@
 * [Structures][structures]  
 
 [overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Overview
+[whatMakesCobaltUnique]: https://github.com/Michael2109/JVM-Compiler/wiki/What-Makes-Cobalt-Unique
 
 [projectPlan]: https://github.com/Michael2109/JVM-Compiler/wiki/Project-Plan
 [iteration1]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-1
