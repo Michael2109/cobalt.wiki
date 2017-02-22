@@ -62,7 +62,7 @@
 * [Structures][structures]  
 
 [overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Overview
-[whatMakesCobaltUnique]: https://github.com/Michael2109/JVM-Compiler/wiki/What-makes-Cobalt-unique?
+[whatMakesCobaltUnique]: https://github.com/Michael2109/JVM-Compiler/wiki/What-makes-Cobalt-unique%3F
 
 [projectPlan]: https://github.com/Michael2109/JVM-Compiler/wiki/Project-Plan
 [iteration1]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-1
