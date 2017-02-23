@@ -50,7 +50,8 @@
 * [Type Of][typeOf]  
 * [Asynchronous Multi-threading][asynchronousMultithreading]  
 * [XML and JSON][xmlAndJSON] 
-* [Other][other] 
+* [Other][other]  
+* [Thoughts][thoughts]
  
 ####Functional Features
 * [Partial Application][partialApplication]  
@@ -110,6 +111,7 @@
 [asynchronousMultithreading]: https://github.com/Michael2109/JVM-Compiler/wiki/Asynchonous-Multithreading
 [xmlAndJSON]: https://github.com/Michael2109/JVM-Compiler/wiki/XML-and-JSON
 [other]: https://github.com/Michael2109/JVM-Compiler/wiki/Other
+[thoughts]: https://github.com/Michael2109/JVM-Compiler/wiki/Thoughts
 
 [partialApplication]: https://github.com/Michael2109/JVM-Compiler/wiki/Partial-Application
 [closures]: https://github.com/Michael2109/JVM-Compiler/wiki/Closures
