@@ -57,6 +57,9 @@
 * [Partial Application][partialApplication]  
 * [Closures][closures]  
 * [Anonymous Functions][anonymousFunctions]  
+* [Higher Order Functions]: [higherOrderFunctions]
+* [Nested Functions]: [nestedFunctions]
+* [Currying]: [currying]
 * [Fat Arrows][fatArrows]  
 
 ####Undecided Features
@@ -116,6 +119,9 @@
 [partialApplication]: https://github.com/Michael2109/JVM-Compiler/wiki/Partial-Application
 [closures]: https://github.com/Michael2109/JVM-Compiler/wiki/Closures
 [anonymousFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Anonymous-Functions
+[higherOrderFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Higher-Order-Functions
+[nestedFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Nested-Functions
+[currying]: https://github.com/Michael2109/JVM-Compiler/wiki/Currying
 [fatArrows]: https://github.com/Michael2109/JVM-Compiler/wiki/Fat-Arrows
 
 [structures]: https://github.com/Michael2109/JVM-Compiler/wiki/Structures
