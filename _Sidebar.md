@@ -54,8 +54,7 @@
 * [Thoughts][thoughts]
  
 ####Functional Features
-* [Partial Application][partialApplication]  
-* [Closures][closures]  
+* [Partial Application][partialApplication]   
 * [Anonymous Functions][anonymousFunctions]  
 * [Higher Order Functions][higherOrderFunctions]
 * [Nested Functions][nestedFunctions]
