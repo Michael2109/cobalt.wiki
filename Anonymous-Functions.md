@@ -1,13 +1,17 @@
-###Anonymous Functions (Copied from Scala - New syntax to be defined with similar concepts)
+Very similar to Scala - New syntax to be defined with similar concepts  
+###Successor function for integers   
 ```
-var inc = (x:Int) => x+1   
-var x = inc(7)-1   
+(x: int) => x + 1
 ```
+###Function with multiple parameters   
 ```
-var mul = (x: Int, y: Int) => x*y   
-println(mul(3, 4))
+(x: int, y: int) => "(" + x + ", " + y + ")"
 ```
+###Function with no parameters   
 ```
-var userDir = () => { System.getProperty("user.dir") }
-println( userDir )
+() => println("Hello World")
+```
+###Defining a value as a function
+```
+val example:int = (x: int) => x + 1
 ```
