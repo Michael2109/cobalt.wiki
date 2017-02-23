@@ -61,6 +61,7 @@
 * [Nested Functions][nestedFunctions]
 * [Currying][currying]
 * [Fat Arrows][fatArrows]  
+* [Other Functional Features][otherFunctionalFeatures]  
 
 ####Undecided Features
 * [Structures][structures]  
@@ -123,5 +124,6 @@
 [nestedFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Nested-Functions
 [currying]: https://github.com/Michael2109/JVM-Compiler/wiki/Currying
 [fatArrows]: https://github.com/Michael2109/JVM-Compiler/wiki/Fat-Arrows
+[otherFunctionalFeatures]: https://github.com/Michael2109/JVM-Compiler/wiki/Other-Functional-Features
 
 [structures]: https://github.com/Michael2109/JVM-Compiler/wiki/Structures
