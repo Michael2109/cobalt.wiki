@@ -1,5 +1,6 @@
 This page contains any ideas for features that could be included in the language.   
 
+#Properties
 ##Auto-property initializers  
 ```
 class TimePeriod:
