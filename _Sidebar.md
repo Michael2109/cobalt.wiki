@@ -57,9 +57,9 @@
 * [Partial Application][partialApplication]  
 * [Closures][closures]  
 * [Anonymous Functions][anonymousFunctions]  
-* [Higher Order Functions]: [higherOrderFunctions]
-* [Nested Functions]: [nestedFunctions]
-* [Currying]: [currying]
+* [Higher Order Functions][higherOrderFunctions]
+* [Nested Functions][nestedFunctions]
+* [Currying][currying]
 * [Fat Arrows][fatArrows]  
 
 ####Undecided Features
