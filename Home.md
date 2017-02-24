@@ -57,6 +57,7 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
 As the code is looped through line by line a block structure is created. A block contains a reference to its parent and a list of sub blocks depending on whether it contains nested blocks within it. E.g. A while loop block would have anything defined inside it as a sub block.   
 Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The resulting string is written to a file. 
 ```
+// IntegerBlock
 def getOpeningCode: String = {
   asm.visitLdcInsn("new Integer(" + value + ")") +
     asm.visitVarInsn("ISTORE", id)
@@ -69,11 +70,9 @@ def getClosingCode: String = {
 **UPDATE**  
 Blocks will continue to have the "getOpeningCode()" and "getClosingCode()" methods. Instead of defining each line of the returned string in these methods the block will contain a "Generator" instance. This class will contain methods to generate the ASM code to abstract out the code.  
 ```
-// Generator Instance - (Defined in the AbstractBlock class)
-val generator:AbstractGenerator = new IntegerGen()
-
+//IntegerBlock
 def getOpeningCode: String = {
-  generator.getCode()
+  IntegerGen.getOpeningCode()
 }
 
 def getClosingCode: String = {
