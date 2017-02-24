@@ -9,7 +9,7 @@ Currently the project is at the initial stages but is built on a very strong str
 
 We're currently looking for contributors so if you are interested then please get in contact!
 
-##Brief Overview
+##Overview
 The compiler is made of four main sections. This structure should allow for expansion in any direction.  
 
 ###Parsing
