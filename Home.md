@@ -1,4 +1,5 @@
-Welcome to the Cobalt project.
+Welcome to the Cobalt project.  
+If you are interested in the project and would like to contribute then please send me an email. We are at the early development stages so it is the perfect time to join!
 
 ##Overview
 The compiler is made of four main sections. This structure should allow for expansion in any direction.  
