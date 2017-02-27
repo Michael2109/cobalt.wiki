@@ -11,6 +11,9 @@
 * [Iteration 4][iteration4]
 * [Iteration 5][iteration5]
 
+##Coding Guidelines  
+* [Coding Guidelines][codingGuidelines]
+
 ##How it works
 * [Home][home]
 * [Parsing][parsing]
@@ -74,6 +77,8 @@
 [iteration3]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-3
 [iteration4]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-4
 [iteration5]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-5
+
+[codingGuidelines]: https://github.com/Michael2109/JVM-Compiler/wiki/Coding-Guidelines
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
