@@ -55,7 +55,7 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
 ```
 ###Bytecode generation
 As the code is looped through line by line a block structure is created. A block contains a reference to its parent and a list of sub blocks depending on whether it contains nested blocks within it. E.g. A while loop block would have anything defined inside it as a sub block.   
-Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The getOpeningCode and getClosingCode methods call methods from within an object called "<BlockName>Gen.scala". Generator classes contain all Java ASM code to be created.  
+Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The getOpeningCode and getClosingCode methods call methods from within an object extending "Gen.scala". Generator classes contain all Java ASM code to be created.  
 ```
 //IntegerBlock
 def getOpeningCode: String = {
