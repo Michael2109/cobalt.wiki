@@ -41,12 +41,11 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
   def getType: String = "int"
 
   def getOpeningCode: String = {
-    asm.visitLdcInsn("new Integer(" + value + ")") +
-      asm.visitVarInsn("ISTORE", id)
+     IntegerGen.getOpeningCode()
   }
 
   def getClosingCode: String = {
-    ""
+     ""
   }
 
   override def toString: String = "int: " + name + " = " + value
