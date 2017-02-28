@@ -11,7 +11,9 @@ Iteration 1 will for focusing on the core language features excluding the functi
 * Object class - Cobalt version
     * Objects should extend a cobalt object class instead of Java
 * Printing 
-   * Printf  
+    * print
+    * println
+    * printf  
 * Primitives - Automatically be boxed? 
     * public, private, protected, open
         * boolean 
