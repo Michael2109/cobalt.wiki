@@ -61,10 +61,23 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * AND/OR
 * Switch statements (May be replaced by "case")  
 * While loop  
+    * Single statements
+    * Multiple statements
 * do while loop  
+    * Single statement
+    * Multiple statements
 * Try, catch, finally  
-* Type of  
-* Casting  
+    * Try
+    * Catch
+        * Single exception
+        * Multiple Exceptions
+    * Finally
+* Is 
+    * Check if is a type
+    * If true then cast for if statement
+* As  
+    * Cast to a type
+
 
 #Starting Date  
 **01/04/2017**  
