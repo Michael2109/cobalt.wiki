@@ -32,12 +32,31 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * String value
     * String equals
     * Should String be rewritten?
+* Operators
+    * Add
+    * Subtract
+    * Multiply
+    * Divide
+    * Power of
+    * Modulus  
 * Classes
-    * 
-* Classes and Objects  
-* Modifiers  
-* Operators  
-* If statements  
+    * public
+    * private
+    * protected
+    * open
+    * extends multiple classes
+    * implements classes/interfaces
+    * Define arguments
+* Objects
+    * Define an object
+    * Initialize a val to an object
+    * Call object method
+    * Pass arguments to object
+* If/else statements  
+    * If
+    * Else
+    * Convert multiple statements into one boolean
+    * AND/OR
 * Switch statements (May be replaced by "case")  
 * While loop  
 * do while loop  
