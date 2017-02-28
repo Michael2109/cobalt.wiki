@@ -24,3 +24,10 @@ Functional language features.
 Add support for reading of other file types as objects.  
 
 
+#Sprint Planning  
+* Understand: What are the user needs, business need and technology capacities?
+* Define: What is the key strategy and focus?
+* Diverge: How might we explore as many ideas as possible?
+* Decide: Select the best ideas so far.
+* Prototype: Create an artifact that allows to test the ideas with users.
+* Validate: Test the ideas with users, business stakeholders and technical experts.
