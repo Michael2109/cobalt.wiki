@@ -14,6 +14,9 @@
 ##Coding Guidelines  
 * [Coding Guidelines][codingGuidelines]
 
+## Github Plugins
+* [Github Plugins][githubPlugins]
+
 ##How it works
 * [Home][home]
 * [Parsing][parsing]
@@ -79,6 +82,8 @@
 [iteration5]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-5
 
 [codingGuidelines]: https://github.com/Michael2109/JVM-Compiler/wiki/Coding-Guidelines
+
+[githubPlugins]: https://github.com/Michael2109/JVM-Compiler/wiki/Github-Plugins
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
