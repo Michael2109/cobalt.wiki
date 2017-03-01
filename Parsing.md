@@ -41,3 +41,7 @@ As the file is read line by line it is parsed, split into an array of blocks. Ev
 "val example:int = 10" should be an "IntegerBlock(val example:int)" and an "AssignmentBlock(=10)"
 IntegerBlock.addChild(AssignmentBlock) 
 ```
+Expressions will have to be added. These will be added to a list within blocks. 
+```
+x + 5 + 10
+```
