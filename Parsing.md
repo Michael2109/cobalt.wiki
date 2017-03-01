@@ -21,3 +21,23 @@ class IntegerParser extends Parser[IntegerBlock] {
   }
 }
 ```
+*Update*  
+There is now a "getRegexs" method that returns a list of all regular expressions to be looped through when parsing. The "shouldParse" method has been moved to the "Parse" class so it is accessible for all children classes.  
+Parsing method had to be changed due to issues caused by reading one line at a time.  
+Originally a line would be read, parsed and a block would be generated depending on what the line represented.
+```
+"val example:int = 10" would have an "IntegerBlock" created to represent it. 
+```
+What is needed is for a line to be made of multiple blocks. 
+```
+"val example:int = 10" should be an "IntegerBlock(val example:int)" and an "AssignmentBlock(=10)"
+```
+Another example
+```
+"while(true) x += 1" would be split into a "WhileBlock" and an "AddBlock".
+```
+As the file is read line by line it is parsed, split into an array of blocks. Everything will work the same apart from any extra blocks found will be added as a child for the starting block.  
+```
+"val example:int = 10" should be an "IntegerBlock(val example:int)" and an "AssignmentBlock(=10)"
+IntegerBlock.addChild(AssignmentBlock) 
+```
