@@ -1,7 +1,6 @@
 #Contents
 
 * [Overview][overview]
-* [What makes Cobalt unique?][whatMakesCobaltUnique]
 
 ##Project Plan  
 * [Project Plan][projectPlan]
@@ -18,7 +17,7 @@
 * [Github Plugins][githubPlugins]
 
 ##How it works
-* [Home][home]
+* [How it works][howItWorks]
 * [Parsing][parsing]
 * [Tokenization][tokenization]
 * [Blocks][blocks]
@@ -85,7 +84,7 @@
 
 [githubPlugins]: https://github.com/Michael2109/JVM-Compiler/wiki/Github-Plugins
 
-[home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
+[howItWorks]: https://github.com/Michael2109/JVM-Compiler/wiki/How-it-works
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
