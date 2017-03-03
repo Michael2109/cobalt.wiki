@@ -11,12 +11,9 @@ Press the refresh all Gradle projects button.
 As program arguments you need an input folder, output folder and bytecode build folder.   
 The arguments are as specified:
 ```
-"cobalt_source" "cobalt_asm" "cobalt_build"
+"cobalt_source" "src/main/java" "build/classes/main"
 ```
 Run the "Runtime.java" file to execute the application. (Currently converting Runtime.java to Runtime.scala)
 
 ##Debugging
 Open the generated class file to decompile the code and check the code was generated correctly. 
-
-##Install Zenhub for Project Management  
-https://www.zenhub.com/
