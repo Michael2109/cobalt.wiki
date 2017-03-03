@@ -4,10 +4,10 @@ Iteration 1 will for focusing on the core language features excluding the functi
 #Features   
 * Package definition - **Complete**
 * Imports - **Complete**   
-* Comments  
-   * Block comments
-   * Single line comments
-   * C Style comments
+* Comments - **Complete**    
+   * Block comments - **Complete**  
+   * Single line comments - **Complete**  
+   * C Style comments - **Complete**  
 * Object class - Cobalt version
     * Objects should extend a cobalt object class instead of Java
 * Printing 
@@ -24,9 +24,8 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * long
         * float
         * double
-* List
-* Array
-* ListBuffer
+* Assignment - Allow assignment of values
+* Immutable/Mutable variables - val/var
 * Assignment 
     * Parse
 * Strings  
@@ -72,10 +71,10 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * Single exception
         * Multiple Exceptions
     * Finally
-* Is 
+* is 
     * Check if is a type
     * If true then cast for if statement
-* As  
+* as  
     * Cast to a type
 
 
