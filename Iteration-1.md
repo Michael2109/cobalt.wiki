@@ -26,8 +26,6 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * double
 * Assignment - Allow assignment of values
 * Immutable/Mutable variables - val/var
-* Assignment 
-    * Parse
 * Strings  
     * String object
     * String value
@@ -76,6 +74,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * If true then cast for if statement
 * as  
     * Cast to a type
+* ternary operator
 
 
 #Starting Date  
