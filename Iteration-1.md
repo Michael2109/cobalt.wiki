@@ -14,7 +14,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * print
     * println
     * printf  
-* Primitives - Automatically be boxed? 
+* Primitives
     * public, private, protected, open
         * boolean 
         * char
