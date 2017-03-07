@@ -17,7 +17,6 @@
 * [Github Plugins][githubPlugins]
 
 ##How it works
-* [How it works][howItWorks]
 * [Parsing][parsing]
 * [Tokenization][tokenization]
 * [Blocks][blocks]
