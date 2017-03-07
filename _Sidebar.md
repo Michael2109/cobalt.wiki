@@ -86,7 +86,6 @@
 
 [githubPlugins]: https://github.com/Michael2109/JVM-Compiler/wiki/Github-Plugins
 
-[howItWorks]: https://github.com/Michael2109/JVM-Compiler/wiki/How-it-works
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
