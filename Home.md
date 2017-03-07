@@ -2,7 +2,7 @@ Welcome to the Cobalt project.
 If you are interested in the project and would like to contribute then please send me an email. We are at the early development stages so it is the perfect time to join!
 
 ##Overview
-The compiler is made of four main sections. This structure should allow for expansion in any direction.  
+The compiler is made of four main sections. 
 
 ###Parsing
 Parsing is first done using regular expressions to decide what a string represents.  
@@ -23,7 +23,7 @@ val value: String = tokenizer.nextToken.token
 val block = new IntegerBlock(superBlock, name, value)
 ```
 
-###Blocks  
+###Block creation (AST tree)  
 When the string is tokenized a new block is created with the relevant information used as arguments. The generated block stores all information required to generate byte code. 
 ```
 package compiler.block.primitives
