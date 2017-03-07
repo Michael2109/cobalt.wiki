@@ -78,7 +78,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
 
 
 #Starting Date  
-**01/04/2017**  
+**01/03/2017**  
 
 #Plan  
 The sprint plan must be organised into sections with estimated completion times.  
