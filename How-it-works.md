@@ -1,6 +1,5 @@
 ##Overview
-The compiler is made of four main sections. This structure should allow for expansion in any direction.  
-
+The compiler is made of four main sections. 
 ###Parsing
 Parsing is first done using regular expressions to decide what a string represents.  
 E.g. Regular expression for defining an primitive integer. 
