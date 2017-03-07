@@ -2,17 +2,16 @@
 Iteration 1 will for focusing on the core language features excluding the functional features. The language specification expands on each of the required features.  
 
 ##Completion Stage Key
-* "" - Incomplete
-* "T" - Unit Tests Required
-* "Complete" - Complete
+* IMPLEMENTED - Feature has been implemented
+* TESTED - Unit Tests Required
 
 #Features   
-* Package definition - **Complete**
-* Imports - **Complete**   
-* Comments - **Complete**    
-   * Block comments - **Complete**  
-   * Single line comments - **Complete**  
-   * C Style comments - **Complete**  
+* Package definition - **IMPLEMENTED**
+* Imports - **IMPLEMENTED**   
+* Comments - **IMPLEMENTED**    
+   * Block comments - **IMPLEMENTED**  
+   * Single line comments - **IMPLEMENTED**  
+   * C Style comments - **IMPLEMENTED**  
 * Object class - Cobalt version
     * Objects should extend a cobalt object class instead of Java
 * Printing 
