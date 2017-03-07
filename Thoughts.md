@@ -11,3 +11,12 @@ class TimePeriod:
         set:
             seconds = value * 3600
 ```  
+#Automatic Casting
+If a float is used when defining an integer it is automatically cast to an integer. 
+```
+val x:int = 5.0f
+```
+Equivalent
+```
+val x:int = (int) 5.0f
+```
