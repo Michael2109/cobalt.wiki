@@ -2,6 +2,9 @@
 
 * [Overview][overview]
 
+##Language Specifications
+* [Language Specifications][languageSpecifications]
+
 ##Project Plan  
 * [Project Plan][projectPlan]
 * [Iteration 1][iteration1]
@@ -34,9 +37,6 @@
 
 ##Research
 * [Reverse Polish Notation][reversePolishNotation]
-  
-##Language Specifications
-* [Language Specifications][languageSpecifications]
 
 ####Undecided Features
 * [Structures][structures]  
