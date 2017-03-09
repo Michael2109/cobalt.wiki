@@ -1,3 +1,3 @@
-Here is a set of coding guidelines that must be followed to ensure high quality code as we progress through this project.  
+Please refer to the official Scala style guide for coding guidelines. 
 
-* Minimal usage of the "var" keyword
+http://docs.scala-lang.org/style/
