@@ -14,40 +14,9 @@ Should have a Utils method that takes a list of blocks and will return them in r
 
 If an "=" is used then the relevant "$STORE" will be used at the end for the variable ID.
 
-####Java Converter
-```java
-for (int i = 0; i < in.length; i++){
-        switch (in[i]) {
-        case '+':
-        case '-':
-            while (!stack.empty() && (stack.peek() == '*' || stack.peek() == '/')) {
-                out.append(' ');
-                out.append(stack.pop());
-            }
-            out.append(' ');
-            stack.push(in[i]);
-            break;
-        case '*':
-        case '/':
-            out.append(' ');
-            stack.push(in[i]);
-            break;
-        case '(':
-            stack.push(in[i]);
-            break;
-        case ')':
-            while (!stack.empty() && stack.peek() != '(') {
-                out.append(' ');
-                out.append(stack.pop());
-            }
-            stack.pop();
-            break;
-        default:
-            out.append(in[i]);
-            break;
-        }
-}
-```
+####Example algorithm implemented in Java  
+This algorithm has been incoorporated using Blocks instead of Strings. Reordering of the Blocks works using parenthesis.  
+http://andreinc.net/2010/10/05/converting-infix-to-rpn-shunting-yard-algorithm/
 
 ####Testing
 ```
@@ -63,3 +32,6 @@ assertequals("52+(1+2)*4-3", "52 1 2 + 4 * 3 -");
 assertequals("52+((1+2)*4)-3", "52 1 2 + 4 * 3 -");
 assertequals("(52+1+2)*4-3", "52 1 + 2 + 4 * 3 -");
 ```
+
+####Complete
+Reverse polish notation has now been incorporated into the project and will reorder a list of Blocks.
