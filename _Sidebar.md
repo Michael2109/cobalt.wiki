@@ -1,5 +1,6 @@
 #Contents
 
+* [Home][home]
 * [Overview][overview]
 
 ##Language Specifications
@@ -41,6 +42,7 @@
 ####Undecided Features
 * [Structures][structures]  
 
+[overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
 [overview]: https://github.com/Michael2109/JVM-Compiler/wiki/Overview
 [whatMakesCobaltUnique]: https://github.com/Michael2109/JVM-Compiler/wiki/What-makes-Cobalt-unique%3F
 
