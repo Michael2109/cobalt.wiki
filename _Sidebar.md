@@ -35,39 +35,8 @@
 ##Research
 * [Reverse Polish Notation][reversePolishNotation]
   
-##Language Specification
-####Basic Features
-* [Package][package]
-* [Imports][imports] 
-* [Comments and Documentation][commentsAndDocumentation]  
-* [Strings][strings]  
-* [Printing][printing]  
-* [Variables][variables]  
-* [Classes and Objects][classesAndObjects]  
-* [Modifiers][modifiers]  
-* [Operators][operators]  
-* [If Statement][ifStatements]  
-* [Switch Statement][switchStatement]  
-* [While Loop][whileLoop]  
-* [Do While Loop][doWhileLoop]  
-* [For Loop][forLoop]  
-* [For Each][forEach]  
-* [Try, Catch, Finally][tryCatchFinally]  
-* [Casting][casting]  
-* [Type Of][typeOf]  
-* [Asynchronous Multi-threading][asynchronousMultithreading]  
-* [XML and JSON][xmlAndJSON] 
-* [Other][other]  
-* [Thoughts][thoughts]
- 
-####Functional Features
-* [Partial Application][partialApplication]   
-* [Anonymous Functions][anonymousFunctions]  
-* [Higher Order Functions][higherOrderFunctions]
-* [Nested Functions][nestedFunctions]
-* [Currying][currying]
-* [Fat Arrows][fatArrows]  
-* [Other Functional Features][otherFunctionalFeatures]  
+##Language Specifications
+* [Language Specifications][languageSpecifications]
 
 ####Undecided Features
 * [Structures][structures]  
