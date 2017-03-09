@@ -17,9 +17,6 @@
 ##Coding Guidelines  
 * [Coding Guidelines][codingGuidelines]
 
-## Github Plugins
-* [Github Plugins][githubPlugins]
-
 ##How it works
 * [Parsing][parsing]
 * [Tokenization][tokenization]
@@ -54,8 +51,6 @@
 [iteration5]: https://github.com/Michael2109/JVM-Compiler/wiki/Iteration-5
 
 [codingGuidelines]: https://github.com/Michael2109/JVM-Compiler/wiki/Coding-Guidelines
-
-[githubPlugins]: https://github.com/Michael2109/JVM-Compiler/wiki/Github-Plugins
 
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
