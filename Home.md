@@ -41,7 +41,7 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
   def getType: String = "int"
 
   def getOpeningCode: String = {
-     IntegerGen.getOpeningCode()
+     IntegerGen.getOpeningCode(name, value)
   }
 
   def getClosingCode: String = {
@@ -58,7 +58,7 @@ Blocks are recursively looped through and have the getOpeningCode and getClosing
 ```
 //IntegerBlock
 def getOpeningCode: String = {
-  IntegerGen.getOpeningCode()
+  IntegerGen.getOpeningCode(value)
 }
 
 def getClosingCode: String = {
