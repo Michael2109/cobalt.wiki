@@ -20,3 +20,10 @@ Equivalent
 ```
 val x:int = (int) 5.0f
 ```
+#Single line to assign multiple values
+```cobol
+01  input              pic x.
+    88 alphabet        value "a" thru "z".
+    88 digit           value "0" thru "9".
+    88 fullftop        value ".".
+```
