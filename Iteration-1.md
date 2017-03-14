@@ -3,27 +3,30 @@ Iteration 1 will for focusing on the core language features excluding the functi
 
 #Features   
 * Package definition **COMPLETE**
-* Imports
-* Comments
-   * Block comments
-   * Single line comments 
-   * C Style comments
+* Imports **COMPLETE**
+* Comments **COMPLETE**
+   * Block comments **COMPLETE**
+   * Single line comments **COMPLETE**
+   * C Style comments **COMPLETE**
 * Object class - Cobalt version
     * Objects should extend a cobalt object class instead of Java
 * Printing 
     * print
     * println
     * printf  
-* Primitives
-    * public, private, protected, open
-        * boolean 
-        * char
-        * byte
-        * short
-        * int
-        * long
-        * float
-        * double
+* Defining Primitives
+    * public
+    * private
+    * protected
+    * open
+        * boolean **COMPLETE**
+        * char **COMPLETE**
+        * byte **COMPLETE**
+        * short **COMPLETE**
+        * int **COMPLETE**
+        * long **COMPLETE**
+        * float **COMPLETE**
+        * double **COMPLETE**
 * Assignment - Allow assignment of values
 * Immutable/Mutable variables - val/var
 * Strings  
@@ -38,6 +41,14 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * Divide
     * Power of
     * Modulus  
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
 * Classes
     * public
     * private
