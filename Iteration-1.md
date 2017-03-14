@@ -18,7 +18,6 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * public
     * private
     * protected
-    * open
         * boolean **COMPLETE**
         * char **COMPLETE**
         * byte **COMPLETE**
