@@ -75,10 +75,12 @@ ifElse(true):
 ```
 
 # If-Let
+```
 user=> (defn positive-number-seq [numbers]
          (if-let [pos-nums (seq (filter pos? numbers))]
           pos-nums
           "no positive numbers"))
+```
 # User can add bytecode within classes
 Allow for users to add their own bytecode to add their own features dynamically to the language
 
