@@ -33,18 +33,20 @@ let binds a value with a symbol. The value can be a plain type like an int or a 
 fun is a keyword that introduces an anonymous function - think lambda expression if you're familiar with C#.
 
 Those are the two important ones, in the sense that all the others usages you've seen can be thought as syntax sugar for those two. So to define a function, you can say something like this:
-
+``` f#
  let myFunction = 
      fun firstArg secondArg ->
         someOperation firstArg secondArg
+```
 And that's very clear way of saying it. You declare that you have a function and then bind it to the myFunction symbol.
 
 But you can save yourself some typing by just conflating anonymous function declaration and binding it to a symbol with let:
-
+``` f#
  let myFunction firstArg secondArg =
     someOperation firstArg secondArg  
+```
 What function does is a bit trickier - you combine an anonymous single-argument function declaration with a match expression, by matching on an implicit argument. So these two are equivalent:
-``` fsharp
+``` f#
 let myFunction firstArg secondArg =
     match secondArg with
     | "foo" -> firstArg
