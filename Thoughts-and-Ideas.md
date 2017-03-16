@@ -1,0 +1,57 @@
+This page contains any ideas for features that could be included in the language.   
+
+# Properties
+## Auto-property initializers  
+```
+class TimePeriod:
+    var seconds:double;
+    val Hours:double
+        get:
+            seconds / 3600
+        set:
+            seconds = value * 3600
+```  
+# Automatic Casting
+If a float is used when defining an integer it is automatically cast to an integer. 
+```
+val x:int = 5.0f
+```
+Equivalent
+```
+val x:int = (int) 5.0f
+```
+# Single line to assign multiple values
+```cobol
+01  input              pic x.
+    88 alphabet        value "a" thru "z".
+    88 digit           value "0" thru "9".
+    88 fullftop        value ".".
+```
+# Let, fun and function (F#)
+let binds a value with a symbol. The value can be a plain type like an int or a string, but it can also be a function. In FP functions are values and can be treated in the same way as those types.
+
+fun is a keyword that introduces an anonymous function - think lambda expression if you're familiar with C#.
+
+Those are the two important ones, in the sense that all the others usages you've seen can be thought as syntax sugar for those two. So to define a function, you can say something like this:
+
+ let myFunction = 
+     fun firstArg secondArg ->
+        someOperation firstArg secondArg
+And that's very clear way of saying it. You declare that you have a function and then bind it to the myFunction symbol.
+
+But you can save yourself some typing by just conflating anonymous function declaration and binding it to a symbol with let:
+
+ let myFunction firstArg secondArg =
+    someOperation firstArg secondArg  
+What function does is a bit trickier - you combine an anonymous single-argument function declaration with a match expression, by matching on an implicit argument. So these two are equivalent:
+``` fsharp
+let myFunction firstArg secondArg =
+    match secondArg with
+    | "foo" -> firstArg
+    | x -> x
+
+let myFunction firstArg = function
+    | "foo" -> firstArg
+    | x -> x    
+```
+If you're just starting on F#, I'd steer clear of that one. It has its uses (mainly for providing succinct higher order functions for maps/filters etc.), but results in code less readable at a glance.
