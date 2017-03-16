@@ -13,10 +13,10 @@
 * [Iteration 4][iteration4]
 * [Iteration 5][iteration5]
 
-##Coding Guidelines  
+## Coding Guidelines  
 * [Coding Guidelines][codingGuidelines]
 
-##How it works
+## How it works
 * [Parsing][parsing]
 * [Tokenization][tokenization]
 * [Blocks][blocks]
@@ -26,16 +26,16 @@
 * [Tree Structure][treeStructure]
 * [ASM Type][asmType]
   
-##Running the application  
+## Running the application  
 * [Getting Started][gettingStarted]
 
-##Example code  
+## Example code  
 * [Example Code][exampleCode]  
 
-##Research
+## Research
 * [Reverse Polish Notation][reversePolishNotation]
 
-####Undecided Features
+#### Undecided Features
 * [Structures][structures]  
 
 [home]: https://github.com/Michael2109/JVM-Compiler/wiki/Home
