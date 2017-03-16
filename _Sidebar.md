@@ -1,11 +1,11 @@
-#Contents
+# Contents
 * [Home][home]
 * [Overview][overview]
 
-##Language Specifications
+## Language Specifications
 * [Language Specifications][languageSpecifications]
 
-##Project Plan  
+## Project Plan  
 * [Project Plan][projectPlan]
 * [Iteration 1][iteration1]
 * [Iteration 2][iteration2]
