@@ -1,16 +1,16 @@
 Welcome to the Cobalt project.  
 If you are interested in the project and would like to contribute then please get in contact!
 
-##Overview
+## Overview
 The compiler is made of four main sections. 
 
-###Parsing
+### Parsing
 Parsing is first done using regular expressions to decide what a string represents.  
 E.g. Regular expression for defining an primitive integer. 
 ```
 "var[ ]+[a-zA-Z][a-zA-Z0-9]*[ ]*:int[ ]*[=][ ]*[0-9]+[ ]*"
 ```
-###Tokenization  
+### Tokenization  
 When parsing has decided what the string represents it then tokenizes it. This is splitting a string into tokens. The tokens can then be iterated through to get the value and the type.
 ```
 val tokenizer = new Tokenizer(line)
@@ -23,7 +23,7 @@ val value: String = tokenizer.nextToken.token
 val block = new IntegerBlock(superBlock, name, value)
 ```
 
-###Block creation (AST tree)  
+### Block creation (AST tree)  
 When the string is tokenized a new block is created with the relevant information used as arguments. The generated block stores all information required to generate byte code. 
 ```
 package compiler.block.primitives
@@ -52,7 +52,7 @@ class IntegerBlock(var superBlockInit: Block, var name: String, var value: Strin
 
 }
 ```
-###Bytecode generation
+### Bytecode generation
 As the code is looped through line by line a block structure is created. A block contains a reference to its parent and a list of sub blocks depending on whether it contains nested blocks within it. E.g. A while loop block would have anything defined inside it as a sub block.   
 Blocks are recursively looped through and have the getOpeningCode and getClosingCode methods called to generate the bytecode. The getOpeningCode and getClosingCode methods call methods from within an object extending "Gen.scala". Generator classes contain all Java ASM code to be created.  
 ```
