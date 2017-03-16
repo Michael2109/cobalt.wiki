@@ -57,3 +57,31 @@ let myFunction firstArg = function
     | x -> x    
 ```
 If you're just starting on F#, I'd steer clear of that one. It has its uses (mainly for providing succinct higher order functions for maps/filters etc.), but results in code less readable at a glance.
+
+# If
+If-else statement combining into shorter neater code.
+```
+//Original
+if(true):
+    println("This is always printed")
+else: 
+    println("This is never printed")
+
+```
+```
+ifElse(true):
+    println("This is always printed)
+    println("This is never printed")
+```
+
+# If-Let
+user=> (defn positive-number-seq [numbers]
+         (if-let [pos-nums (seq (filter pos? numbers))]
+          pos-nums
+          "no positive numbers"))
+# User can add bytecode within classes
+Allow for users to add their own bytecode to add their own features dynamically to the language
+
+# Lists
+contains, filter, map, exists, sort, etc to be added. 
+
