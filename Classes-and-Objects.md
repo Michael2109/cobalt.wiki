@@ -16,7 +16,7 @@ class MyClass:
         this.b = b  // b = 10
 ```
 
-###Method definition
+### Method definition
 Methods can have default values.
 ```
 def methodName(x : int = 5) <- void:
@@ -28,11 +28,11 @@ def methodName(x : int = 5):
     // doSomething
     // returns this
 ```
-###Create an instance of an object
+### Create an instance of an object
 ```
 val example:MyClass = new MyClass()
 ```
-###Method calls
+### Method calls
 Methods with no parameters don't require parenthesis
 ```
 obj.methodName       // No Parameters
