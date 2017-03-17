@@ -1,4 +1,4 @@
-###Type Of  
+### Type Of  
 Gets the type of an object. In an if statement it will automatically cast if true.  
 ```
 val obj:Object = new ExampleClass()
