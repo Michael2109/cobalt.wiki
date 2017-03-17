@@ -2,7 +2,7 @@ In lexical analysis, tokenization is the process of breaking a stream of text up
 
 The tokenizer takes a String and converts it into tokens depending on a set of rules. 
 
-###Example regular expressions and their token enums
+### Example regular expressions and their token enums
 ```scala
 var tokenDatas = new ArrayList[TokenData]
 tokenDatas.add(new TokenData(Pattern.compile("^((-)?[0-9]+)"), TokenType.INTEGER_LITERAL))
@@ -22,7 +22,7 @@ tokenDatas.add(new TokenData(Pattern.compile("^([>=])"), TokenType.LARGER_THAN_E
 tokenDatas.add(new TokenData(Pattern.compile("^([a-zA-Z][a-zA-Z0-9]*)"), TokenType.IDENTIFIER))
 ```
 
-###Example using the tokenizer
+### Example using the tokenizer
 ```
 val line:String = "var example:int = 10"
 val tokenizer = new Tokenizer(line)
