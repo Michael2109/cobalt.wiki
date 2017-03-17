@@ -1,7 +1,7 @@
-#Advanced Parsing  
+# Advanced Parsing  
 Iteration 2 will focus on throwing errors if any code is incorrect.   
 
-#Features  
+# Features  
 * Checking defined variables against the symbol table.  
 * Checking defined methods against the symbol table.
 * Storing all variables/methods from different classes in the symbol table to check if they are available.  
