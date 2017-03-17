@@ -14,11 +14,11 @@ Should have a Utils method that takes a list of blocks and will return them in r
 
 If an "=" is used then the relevant "$STORE" will be used at the end for the variable ID.
 
-####Example algorithm implemented in Java  
+#### Example algorithm implemented in Java  
 This algorithm has been incoorporated using Blocks instead of Strings. Reordering of the Blocks works using parenthesis.  
 http://andreinc.net/2010/10/05/converting-infix-to-rpn-shunting-yard-algorithm/
 
-####Testing
+#### Testing
 ```
 assertequals("1", "1"); // positive number
 assertequals("-1", "-1"); // negative number
@@ -33,5 +33,5 @@ assertequals("52+((1+2)*4)-3", "52 1 2 + 4 * 3 -");
 assertequals("(52+1+2)*4-3", "52 1 + 2 + 4 * 3 -");
 ```
 
-####Complete
+#### Complete
 Reverse polish notation has now been incorporated into the project and will reorder a list of Blocks.
