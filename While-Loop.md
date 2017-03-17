@@ -1,4 +1,4 @@
-###While Loop
+### While Loop
 ```
 while (condition):
    doSomething
