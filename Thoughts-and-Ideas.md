@@ -11,6 +11,13 @@ class TimePeriod:
         set:
             seconds = value * 3600
 ```  
+## Multiple arguments
+Multiple arguments can be listed using the variable name. This could replace builders in some cases as it is much more readable and requires a lot less code.  
+```
+new ExampleClass:
+    exampleVar1 = "Example1"
+    exampleVar2 = "Example2"
+```
 # Automatic Casting
 If a float is used when defining an integer it is automatically cast to an integer. 
 ```
@@ -87,3 +94,18 @@ Allow for users to add their own bytecode to add their own features dynamically 
 # Lists
 contains, filter, map, exists, sort, etc to be added. 
 
+# ?? to check if null
+```
+val result:String = value1 ?? value2 ?? value3 ?? ""
+```
+# Aliased Generics 
+```
+using ASimpleName = Dictionary<string, Dictionary<string, List<string>>>;
+```
+It allows you to use ASimpleName, instead of Dictionary<string, Dictionary<string, List<string>>>.
+```
+var _foo;
+
+public IList<Foo> ListOfFoo 
+    { get { return _foo ?? (_foo = new List<Foo>()); } }
+```
