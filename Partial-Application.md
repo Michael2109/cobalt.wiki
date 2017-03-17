@@ -1,4 +1,4 @@
-###Partial Application
+### Partial Application
 ```
 // undefined syntax
 ```
