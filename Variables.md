@@ -1,4 +1,4 @@
-###Variable Types
+### Variable Types
 ```
 val b:byte = 1           // 8 bit   
 val s:short = 2          // 16 bit  
@@ -11,5 +11,5 @@ val c:char = 'g'
 val ss:String = "Example"  
 val obj:ClassName = new ClassName()  
 ```
-###Unsigned Primitives (Being Discussed) 
+### Unsigned Primitives (Being Discussed) 
 Unsigned primitives could possibly be added. This would be useful when using bitwise masks. 
