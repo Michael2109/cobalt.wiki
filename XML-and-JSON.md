@@ -1,8 +1,8 @@
-###Open type System       
+### Open type System       
 When using Java I had to write programs that would return JSON to be decoded by PHP APIs. This would mean that external libraries would have to be used such as GSON etc. With GSON you would have to create a class structure that represents the JSON file you are reading in. This would take time and isn't very tidy if there are multiple nested lists.   
 Instead an Open Type System could be used. This would allow for JSON (and other formats) to be treated as objects. The elements can be converted into variables and then be referenced which would be highly readable and would save generating unneeded classes. 
 
-####Example xml (JSON to use the same concept)
+#### Example xml (JSON to use the same concept)
 *xml file -> Book.xml*   
 ```xml
 <?xml version="1.0"?>
@@ -33,9 +33,9 @@ Instead an Open Type System could be used. This would allow for JSON (and other 
 var xml = new Book() // Define an xml object
 print(xml.catalog.book[0].author) // output "Gambardella, Matthew"
 ```
-###UTF-8 Encoded   
+### UTF-8 Encoded   
 The source files should be UTF-8 encoded.
-###Time class
+### Time class
 In Java
 ```
 long start = System.currentTimeMillis();
