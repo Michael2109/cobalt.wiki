@@ -1,7 +1,7 @@
-#Core Language Features
+# Core Language Features
 Iteration 1 will for focusing on the core language features excluding the functional features. The language specification expands on each of the required features.  
 
-#Features   
+# Features   
 * Package definition **COMPLETE**
 * Imports **COMPLETE**
 * Comments **COMPLETE**
@@ -87,5 +87,5 @@ Iteration 1 will for focusing on the core language features excluding the functi
 * ternary operator
 
 
-#Starting Date  
+# Starting Date  
 **01/03/2017**  
