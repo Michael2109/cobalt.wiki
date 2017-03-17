@@ -1,4 +1,4 @@
-####Basic Features
+#### Basic Features
 * [Package][package]
 * [Imports][imports] 
 * [Comments and Documentation][commentsAndDocumentation]  
@@ -22,7 +22,7 @@
 * [Other][other]  
 * [Thoughts][thoughts]
  
-####Functional Features
+#### Functional Features
 * [Partial Application][partialApplication]   
 * [Anonymous Functions][anonymousFunctions]  
 * [Higher Order Functions][higherOrderFunctions]
