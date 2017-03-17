@@ -56,7 +56,7 @@
 [asynchronousMultithreading]: https://github.com/Michael2109/JVM-Compiler/wiki/Asynchonous-Multithreading
 [xmlAndJSON]: https://github.com/Michael2109/JVM-Compiler/wiki/XML-and-JSON
 [other]: https://github.com/Michael2109/JVM-Compiler/wiki/Other
-[thoughtsAndIdeas]: https://github.com/Michael2109/JVM-Compiler/wiki/Thoughts
+[thoughtsAndIdeas]: https://github.com/Michael2109/JVM-Compiler/wiki/Thoughts-And-Ideas
 
 [partialApplication]: https://github.com/Michael2109/JVM-Compiler/wiki/Partial-Application
 [anonymousFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Anonymous-Functions
