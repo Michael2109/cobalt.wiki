@@ -1,4 +1,5 @@
 Welcome to the Cobalt project.  
+I'm currently working on my own for this project so some pages may be in need of updating as a lot is being added!  
 If you are interested in the project and would like to contribute then please get in contact!
 
 ## Overview
