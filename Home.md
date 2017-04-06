@@ -1,5 +1,5 @@
 Welcome to the Cobalt project.  
-I'm currently working on my own for this project so some pages may be in need of updating as a lot is being added!  
+I'm currently working on my own for this project. Some wiki pages may be in need of updating as a lot of ideas and features are being included at a fast pace.   
 If you are interested in the project and would like to contribute then please get in contact!
 
 ## What makes Cobalt unique? 
