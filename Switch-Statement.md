@@ -1,11 +1,11 @@
 ### Switch
 In Java a switch statement case can only contain one condition for each case. Instead multiple conditions could be allowed.
 ```
-switch(value):
-    case value.method == 1 and value.otherMethod == 5:
+match value with
+    value.method == 1
       // do something
-    case value.method == 2:
+    value.method == 2
       // do something
-    default:
+    _
       print("Default Called") 
 ```
