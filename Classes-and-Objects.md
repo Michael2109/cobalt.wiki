@@ -1,6 +1,6 @@
-# Class Definitions
-The constructor is anything within the class but outside of other methods. Otherwise constructors can be overloaded.   
-Constructors can have default values.
+# Class Definitions   
+Constructors can have default values.  
+Mutable as mutability will be being supported.  
 ```
 class MyClass
     
