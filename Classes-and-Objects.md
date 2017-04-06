@@ -1,4 +1,4 @@
-### Class Definitions
+# Class Definitions
 The constructor is anything within the class but outside of other methods. Otherwise constructors can be overloaded.   
 Constructors can have default values.
 ```
@@ -20,12 +20,9 @@ Immutable method to replace and simplify this.
 class MyClass(a:Int, b:Int)
     println("a=" + a + " b=" + b)
 ```
-Class Regex
-```
-(public[ ]+|protected[ ]+|internal[ ]+)?(open[ ]+|abstract[ ]+)*class[ ]+[a-zA-Z][a-zA-Z0-9]*[ ]*\((([ ]*[a-zA-Z][a-zA-Z0-9]*[ ]*:[ ]*[a-zA-Z][a-zA-Z0-9]*[ ]*[,]?)*)*\)([ ]+extends[ ]+[a-zA-Z][a-zA-Z0-9]*)?+([ ]+implements[ ]+[a-zA-Z][a-zA-Z0-9]*([,][a-zA-Z][a-zA-Z0-9]*)*)?
-```
 
-### Function definition
+
+# Function definition
 Functions can have default values.  
 ```
 functionName(x: int = 5): ReturnType = 
@@ -37,11 +34,11 @@ functionName =
     // doSomething
     // returns this
 ```
-### Create an instance of an object
+# Create an instance of an object
 ```
 example:MyClass = new MyClass()
 ```
-### Method calls
+# Method calls
 Methods with no parameters don't require parenthesis
 ```
 obj.methodName       // No Parameters
