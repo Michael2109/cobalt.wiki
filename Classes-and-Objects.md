@@ -15,6 +15,11 @@ class MyClass
         this.a = a  //a = 42
         this.b = b  // b = 10
 ```
+Immutable method to replace and simplify this. 
+```
+class MyClass(a:Int, b:Int)
+    println("a=" + a + " b=" + b)
+```
 Class Regex
 ```
 (public[ ]+|protected[ ]+|internal[ ]+)?(open[ ]+|abstract[ ]+)*class[ ]+[a-zA-Z][a-zA-Z0-9]*[ ]*\((([ ]*[a-zA-Z][a-zA-Z0-9]*[ ]*:[ ]*[a-zA-Z][a-zA-Z0-9]*[ ]*[,]?)*)*\)([ ]+extends[ ]+[a-zA-Z][a-zA-Z0-9]*)?+([ ]+implements[ ]+[a-zA-Z][a-zA-Z0-9]*([,][a-zA-Z][a-zA-Z0-9]*)*)?
