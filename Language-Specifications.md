@@ -9,7 +9,7 @@
 * [Modifiers][modifiers]  
 * [Operators][operators]  
 * [If Statement][ifStatements]  
-* [Switch Statement][switchStatement]  
+* [Pattern Matching][patternMatching]  
 * [While Loop][whileLoop]  
 * [Do While Loop][doWhileLoop]  
 * [For Loop][forLoop]  
@@ -45,7 +45,7 @@
 [modifiers]: https://github.com/Michael2109/JVM-Compiler/wiki/Modifiers
 [operators]: https://github.com/Michael2109/JVM-Compiler/wiki/Operators
 [ifStatements]: https://github.com/Michael2109/JVM-Compiler/wiki/If-Statement
-[switchStatement]: https://github.com/Michael2109/JVM-Compiler/wiki/Switch-Statement
+[patternMatching]: https://github.com/Michael2109/JVM-Compiler/wiki/Pattern-Matching
 [whileLoop]: https://github.com/Michael2109/JVM-Compiler/wiki/While-Loop
 [doWhileLoop]: https://github.com/Michael2109/JVM-Compiler/wiki/Do-While-Loop
 [forLoop]: https://github.com/Michael2109/JVM-Compiler/wiki/For-Loop
