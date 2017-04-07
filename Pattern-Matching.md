@@ -1,4 +1,4 @@
-### Switch - (Will be pattern matching)
+### Pattern Matching
 ```
 match value with
     1 ->  // do something
