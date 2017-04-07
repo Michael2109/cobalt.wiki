@@ -2,7 +2,7 @@ Parsing, syntax analysis or syntactic analysis is the process of analysing a str
 
 **How it works?**   
 Each line is looped through. A check is made to find what the line represents.  
-E.g "int x = 5" would be parsed as an integer definition. 
+E.g "x = 5" would be parsed as an declaration of a variable (if not already declared), an assignment and an integer.  
 If the line is parsed then it is tokenized. 
 After being split into the tokens the tokens are traversed through to get the relevant information to define a new block.
 
