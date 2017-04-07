@@ -66,7 +66,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * Else
     * Convert multiple statements into one boolean
     * AND/OR
-* Switch statements (May be replaced by "case")  
+* Pattern Matching
 * While loop  
     * Single statements
     * Multiple statements
