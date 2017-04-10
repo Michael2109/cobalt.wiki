@@ -1,4 +1,6 @@
-Comparing Scala to Cobalt  
+## Comparing Scala to Cobalt  
+  
+## Scala
 ```scala
 import java.io._
 
@@ -37,7 +39,7 @@ object Demo {
    }
 }
 ```
-Cobalt
+## Cobalt
 ```
 
 ```
