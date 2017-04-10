@@ -2,6 +2,9 @@
 * [Home][home]
 * [Overview][overview]
 
+## Scala vs. Cobalt
+* [Scala vs. Cobalt][scalaVsCobalt]
+
 ## Language Specifications
 * [Language Specifications][languageSpecifications]
 
@@ -51,6 +54,7 @@
 
 [codingGuidelines]: https://github.com/Michael2109/JVM-Compiler/wiki/Coding-Guidelines
 
+[scalaVsCobalt]: https://github.com/Michael2109/JVM-Compiler/wiki/Scala-Vs.-Cobalt
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
