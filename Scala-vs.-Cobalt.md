@@ -54,7 +54,7 @@ class Point(xc: Int, yx: Int)
 class Location(override xc: Int, override yc: Int, zc :Int) extends Point(xc, yc){
    mutable z: Int = zc
 
-   def move(dx: Int, dy: Int, dz: Int) {
+   let move(dx: Int, dy: Int, dz: Int) {
       x += dx
       y += dy
       z += dz
