@@ -1,4 +1,6 @@
-## Scala
+# Readability
+
+### Scala
 ```scala
 import java.io._
 
@@ -37,7 +39,7 @@ object Demo {
    }
 }
 ```
-## Cobalt
+### Cobalt
 ```
 import java.io.*
 
