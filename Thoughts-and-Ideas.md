@@ -1,5 +1,22 @@
 This page contains any ideas for features that could be included in the language.   
 
+# 
+In some cases you don't know how many times a recursive method should be called. This means you are left with code that requires a while loop that performs a check each loop and also means immutability isn't possible.   
+Here's an example with a line tokenizer.  
+```scala
+val tokenizer = new Tokenizer("This is an example")
+val statementTokens = new ListBuffer[Token] // Extract information from within the parenthesis
+
+while(tokenizer.peek != null){
+    statementTokens += tokenizer.nextToken
+}
+```
+Cobalt example
+```
+tokenizer = new Tokenizer("This is an example")
+statementTokens = while(tokenizer.peek != null) _ + tokenizer.nextToken
+```
+
 # Properties
 ## Auto-property initializers  
 ```
