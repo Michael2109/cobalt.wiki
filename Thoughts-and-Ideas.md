@@ -34,18 +34,19 @@ class TimePeriod:
 ## Multiple arguments
 Multiple arguments can be listed using the variable name. This could replace builders in some cases as it is much more readable and requires a lot less code.  
 ```
-new ExampleClass:
-    exampleVar1 = "Example1"
-    exampleVar2 = "Example2"
+new ExampleClass(
+    :exampleVar1 = "Example1"
+    :exampleVar2 = "Example2"
+)
 ```
 # Automatic Casting
 If a float is used when defining an integer it is automatically cast to an integer. 
 ```
-val x:int = 5.0f
+x:int = 5.0f
 ```
 Equivalent
 ```
-val x:int = (int) 5.0f
+x:int = (int) 5.0f
 ```
 # Single line to assign multiple values
 ```cobol
