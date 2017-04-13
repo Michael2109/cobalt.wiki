@@ -1,6 +1,9 @@
 This page contains any ideas for features that could be included in the language.   
 
-# 
+# Using Keyword
+Automatically dispose any open connections etc to tidy code and lower risks.  
+
+# Improve immutability
 In some cases you don't know how many times a recursive method should be called. This means you are left with code that requires a while loop that performs a check each loop and also means immutability isn't possible.   
 Here's an example with a line tokenizer.  
 ```scala
@@ -11,7 +14,7 @@ while(tokenizer.peek != null){
     statementTokens += tokenizer.nextToken
 }
 ```
-Cobalt example
+Cobalt example (Need to decide best method of solving this)
 ```
 tokenizer = new Tokenizer("This is an example")
 statementTokens = while(tokenizer.peek != null) _ + tokenizer.nextToken
