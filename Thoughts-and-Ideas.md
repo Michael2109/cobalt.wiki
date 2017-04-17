@@ -1,5 +1,18 @@
 This page contains any ideas for features that could be included in the language.   
 
+# Ternary
+```
+if (a == 0)
+    a = 1;
+else
+    b = 1;
+```
+Cobalt
+```
+(a == 0 ? a : b) = 1;
+```
+
+
 # Automatically return "this"
 This would shorten code as in some situations a new object has to be defined to do this.  
 Scala
