@@ -3,7 +3,7 @@ This page contains any ideas for features that could be included in the language
 # Automatically return "this"
 This would shorten code as in some situations a new object has to be defined to do this.  
 Scala
-```
+```scala
 val file = new File("example.txt")
 file.mkdirs
 file.creatFile
