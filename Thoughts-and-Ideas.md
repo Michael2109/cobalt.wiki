@@ -1,5 +1,18 @@
 This page contains any ideas for features that could be included in the language.   
 
+# Automatically return "this"
+This would shorten code as in some situations a new object has to be defined to do this.  
+Scala
+```
+val file = new File("example.txt")
+file.mkdirs
+file.creatFile
+```
+Cobalt
+```
+new File("example.txt").mkdirs.createFile
+```
+
 # Using Keyword
 Automatically dispose any open connections etc to tidy code and lower risks.  
 
