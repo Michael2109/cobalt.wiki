@@ -8,37 +8,89 @@ Iteration 1 will for focusing on the core language features excluding the functi
    * Block comments **COMPLETE**
    * Single line comments **COMPLETE**
    * C Style comments **COMPLETE**
-* Object class - Cobalt version
-    * Objects should extend a cobalt object class instead of Java
 * Printing 
     * print
-    * println
+    * println ** COMPLETE **
     * printf  
 * Defining Primitives
     * public
+        * Boolean 
+        * Char 
+        * Byte 
+        * Short 
+        * Int 
+        * Long 
+        * Float 
+        * Double 
     * private
+        * Boolean 
+        * Char 
+        * Byte 
+        * Short 
+        * Int 
+        * Long 
+        * Float 
+        * Double 
     * protected
-        * boolean **COMPLETE**
-        * char **COMPLETE**
-        * byte **COMPLETE**
-        * short **COMPLETE**
-        * int **COMPLETE**
-        * long **COMPLETE**
-        * float **COMPLETE**
-        * double **COMPLETE**
-* Assignment - Allow assignment of values
+        * Boolean 
+        * Char 
+        * Byte 
+        * Short 
+        * Int 
+        * Long 
+        * Float 
+        * Double 
+* Assignment - Allow assignment of values ** COMPLETE **
 * Immutable/Mutable variables - val/var
-* Strings  
-    * String object
-    * String value
+* Strings
+    * Create and assign string to variable ** COMPLETE **
     * String equals
-    * Should String be rewritten?
 * Operators
     * Add
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
     * Subtract
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
     * Multiply
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
     * Divide
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
     * Power of
+        * boolean 
+        * char
+        * byte
+        * short
+        * int 
+        * long 
+        * float
+        * double 
     * Modulus  
         * boolean 
         * char
@@ -49,43 +101,29 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * float
         * double 
 * Classes
-    * public
-    * private
-    * protected
-    * open
-    * extends multiple classes
+    * public ** COMPLETE **
+    * private ** COMPLETE **
+    * protected ** COMPLETE **
+    * internal ** COMPLETE **
+    * open ** COMPLETE **
+    * extend a class ** COMPLETE **
     * implements classes/interfaces
     * Define arguments
-* Objects
-    * Define an object
-    * Initialize a val to an object
-    * Call object method
-    * Pass arguments to object
+* Objects ** COMPLETE **
+    * Define an object ** COMPLETE **
+    * Define an object with arguments ** COMPLETE **
+    * Initialize a val to an object ** COMPLETE **
+* Object Methods ** COMPLETE **
+    * Call an objects method ** COMPLETE **
+    * Call an objects method with arguments ** COMPLETE **
 * If/else statements  
     * If
     * Else
     * Convert multiple statements into one boolean
     * AND/OR
-* Pattern Matching
 * While loop  
     * Single statements
     * Multiple statements
-* do while loop  
-    * Single statement
-    * Multiple statements
-* Try, catch, finally  
-    * Try
-    * Catch
-        * Single exception
-        * Multiple Exceptions
-    * Finally
-* is 
-    * Check if is a type
-    * If true then cast for if statement
-* as  
-    * Cast to a type
-* ternary operator
-
 
 # Starting Date  
 **01/03/2017**  
