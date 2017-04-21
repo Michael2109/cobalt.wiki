@@ -10,7 +10,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
    * C Style comments **COMPLETE**
 * Printing 
     * print
-    * println ** COMPLETE **
+    * println **COMPLETE**
     * printf  
 * Defining Primitives
     * public
