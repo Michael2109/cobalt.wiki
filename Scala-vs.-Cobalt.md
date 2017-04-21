@@ -49,7 +49,7 @@ class Point(xc: Int, yx: Int)
     mutable x = xc
     mutable y = yc
     
-    let move(dx: Int, dy: Int)
+    move(dx: Int, dy: Int)
         x += dx
         y += dy
         println("Point x location :" + x)
@@ -58,7 +58,7 @@ class Point(xc: Int, yx: Int)
 class Location(override xc: Int, override yc: Int, zc :Int) extends Point(xc, yc){
    mutable z: Int = zc
 
-   let move(dx: Int, dy: Int, dz: Int) {
+   move(dx: Int, dy: Int, dz: Int) {
       x += dx
       y += dy
       z += dz
@@ -67,7 +67,7 @@ class Location(override xc: Int, override yc: Int, zc :Int) extends Point(xc, yc
       println ("Point z location : " + z)
 
 object Demo
-   let main (args: Array[String])
+   main (args: Array[String])
       loc = new Location(10, 20, 15)
 
       // Move to a new location
