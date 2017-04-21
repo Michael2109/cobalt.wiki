@@ -40,10 +40,10 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * Long 
         * Float 
         * Double 
-* Assignment - Allow assignment of values ** COMPLETE **
+* Assignment - Allow assignment of values **COMPLETE**
 * Immutable/Mutable variables - val/var
 * Strings
-    * Create and assign string to variable ** COMPLETE **
+    * Create and assign string to variable **COMPLETE**
     * String equals
 * Operators
     * Add
@@ -101,21 +101,21 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * float
         * double 
 * Classes
-    * public ** COMPLETE **
-    * private ** COMPLETE **
-    * protected ** COMPLETE **
-    * internal ** COMPLETE **
-    * open ** COMPLETE **
-    * extend a class ** COMPLETE **
+    * public **COMPLETE**
+    * private **COMPLETE**
+    * protected **COMPLETE**
+    * internal **COMPLETE**
+    * open **COMPLETE**
+    * extend a class **COMPLETE**
     * implements classes/interfaces
     * Define arguments
-* Objects ** COMPLETE **
-    * Define an object ** COMPLETE **
-    * Define an object with arguments ** COMPLETE **
-    * Initialize a val to an object ** COMPLETE **
-* Object Methods ** COMPLETE **
-    * Call an objects method ** COMPLETE **
-    * Call an objects method with arguments ** COMPLETE **
+* Objects **COMPLETE**
+    * Define an object **COMPLETE**
+    * Define an object with arguments **COMPLETE**
+    * Initialize a val to an object **COMPLETE**
+* Object Methods **COMPLETE**
+    * Call an objects method **COMPLETE**
+    * Call an objects method with arguments **COMPLETE**
 * If/else statements  
     * If
     * Else
