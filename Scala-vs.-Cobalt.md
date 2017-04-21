@@ -1,3 +1,5 @@
+A comparison of syntax/language features.  
+
 # Readability
 
 ### Scala
