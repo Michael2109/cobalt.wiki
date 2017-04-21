@@ -20,6 +20,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * Long **COMPLETE**
     * Float **COMPLETE**
     * Double **COMPLETE**
+    * Arrays 
 * Primitive Modifiers
     * public
         * Boolean 
@@ -30,6 +31,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * Long 
         * Float 
         * Double 
+        * Arrays 
     * private
         * Boolean 
         * Char 
@@ -39,6 +41,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * Long 
         * Float 
         * Double 
+        * Arrays 
     * protected
         * Boolean 
         * Char 
@@ -48,6 +51,7 @@ Iteration 1 will for focusing on the core language features excluding the functi
         * Long 
         * Float 
         * Double 
+        * Arrays 
 * Assignment - Allow assignment of values **COMPLETE**
 * Immutable/Mutable variables - val/var
 * Strings
