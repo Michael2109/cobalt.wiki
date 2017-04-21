@@ -11,7 +11,16 @@ Iteration 1 will for focusing on the core language features excluding the functi
 * Printing 
     * print
     * println **COMPLETE** 
-* Defining Primitives
+* Primitives
+    * Boolean 
+    * Char **COMPLETE**
+    * Byte **COMPLETE**
+    * Short **COMPLETE**
+    * Int **COMPLETE**
+    * Long **COMPLETE**
+    * Float **COMPLETE**
+    * Double **COMPLETE**
+* Primitive Modifiers
     * public
         * Boolean 
         * Char 
