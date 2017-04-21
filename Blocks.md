@@ -1,4 +1,4 @@
-Blocks are used to represent pieces of code in the memory.  
+Blocks are used to represent the AST in the memory.  
 For every parser there is a block.  
 
 E.g. An IntegerParser creates an IntegerBlock. If the IntegerParser finds an integer definition (regex matches the code) it would create an IntegerBlock object and add it to the tree structure.  
