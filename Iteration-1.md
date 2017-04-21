@@ -46,59 +46,40 @@ Iteration 1 will for focusing on the core language features excluding the functi
     * String equals
 * Operators
     * Add
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
+        * Byte **COMPLETE**
+        * Short **COMPLETE**
+        * Int **COMPLETE**
+        * Long 
+        * Float **COMPLETE**
+        * Double **COMPLETE**
     * Subtract
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
+        * Byte **COMPLETE**
+        * Short **COMPLETE**
+        * Int **COMPLETE**
+        * Long 
+        * Float **COMPLETE**
+        * Double **COMPLETE**
     * Multiply
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
+        * Byte **COMPLETE**
+        * Short **COMPLETE**
+        * Int **COMPLETE**
+        * Long 
+        * Float **COMPLETE**
+        * Double **COMPLETE**
     * Divide
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
-    * Power of
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
+        * Byte **COMPLETE**
+        * Short **COMPLETE**
+        * Int **COMPLETE**
+        * Long 
+        * Float **COMPLETE**
+        * Double **COMPLETE** 
     * Modulus  
-        * boolean 
-        * char
-        * byte
-        * short
-        * int 
-        * long 
-        * float
-        * double 
+        * Byte
+        * Short
+        * Int 
+        * Long 
+        * Float
+        * Double 
 * Classes
     * public **COMPLETE**
     * private **COMPLETE**
