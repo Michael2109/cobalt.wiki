@@ -2,12 +2,6 @@
 ## Overview
 The compiler is made of four main sections. 
 
-### Parsing
-Parsing is first done using regular expressions to decide what a string represents.  
-E.g. Regular expression for defining an primitive integer. 
-```
-"var[ ]+[a-zA-Z][a-zA-Z0-9]*[ ]*:int[ ]*[=][ ]*[0-9]+[ ]*"
-```
 ### Tokenization  
 When parsing has decided what the string represents it then tokenizes it. This is splitting a string into tokens. The tokens can then be iterated through to get the value and the type.
 ```
@@ -21,7 +15,7 @@ val value: String = tokenizer.nextToken.token
 val block = new IntegerBlock(superBlock, name, value)
 ```
 
-### Block creation (AST tree)  
+### Parsing (AST tree)  
 When the string is tokenized a new block is created with the relevant information used as arguments. The generated block stores all information required to generate byte code. 
 ```
 package compiler.block.primitives
