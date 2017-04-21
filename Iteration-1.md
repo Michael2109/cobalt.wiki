@@ -117,6 +117,3 @@ Iteration 1 will for focusing on the core language features excluding the functi
 * While loop  
     * Single statements
     * Multiple statements
-
-# Starting Date  
-**01/03/2017**  
