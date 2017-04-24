@@ -20,9 +20,9 @@
 * [Coding Guidelines][codingGuidelines]
 
 ## How it works
-* [Parsing][parsing]
 * [Tokenization][tokenization]
-* [Blocks][blocks]
+* [Parsing][parsing]
+* [AST][ast]
 * [ASM Code Generation][asmCodeGeneration]
 * [Bytecode][bytecode]
 * [Symbol Table][symbolTable]
@@ -58,7 +58,7 @@
 [languageSpecifications]: https://github.com/Michael2109/JVM-Compiler/wiki/Language-Specifications
 [tokenization]: https://github.com/Michael2109/JVM-Compiler/wiki/Tokenization-(Lexical-Analysis)
 [parsing]: https://github.com/Michael2109/JVM-Compiler/wiki/Parsing
-[blocks]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
+[ast]: https://github.com/Michael2109/JVM-Compiler/wiki/Blocks
 [asmCodeGeneration]: https://github.com/Michael2109/JVM-Compiler/wiki/ASM-Code-Generation
 [bytecode]: https://github.com/Michael2109/JVM-Compiler/wiki/Bytecode
 [symbolTable]: https://github.com/Michael2109/JVM-Compiler/wiki/Symbol-Table
