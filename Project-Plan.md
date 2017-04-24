@@ -8,11 +8,11 @@ All non-functional core language features.
 Advanced parsing to throw errors if any code is incorrect.  
 
 ## Iteration 3  
-Define language specific types for high immutability.  
-E.g. Immutable types such as Scala's "List"  
+Functional language features.  
 
 ## Iteration 4  
-Functional language features.  
+Define language specific types for high immutability.  
+E.g. Immutable types such as Scala's "List"  
 
 ## Iteration 5  
 Add support for reading of other file types as objects.  
