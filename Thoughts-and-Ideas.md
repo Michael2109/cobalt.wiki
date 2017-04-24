@@ -1,5 +1,19 @@
 This page contains any ideas for features that could be included in the language.   
 
+# JS Feature
+```
+function fn(){
+    var cat = "meow";
+    var dog = "woof";
+    return [cat,dog];
+};
+
+var [cat,dog] = fn();  // Handy!
+
+alert(cat);
+alert(dog);
+```
+
 # Ternary
 ```
 if (a == 0)
