@@ -1,3 +1,15 @@
+### Variable Blocks  
+Sometimes a lot of repeated variable calls can be required. 
+```
+example:Example = new Example()
+println(example.id + " " + example.type + " " + example.value + " " + example.name)
+```
+A shorthand for this could be -
+```
+example:Example = new Example()
+    println(id + " " + type + " " + value + " " + name)
+```
+
 ### Binary
 Allow use of binary values as integers
 ```
