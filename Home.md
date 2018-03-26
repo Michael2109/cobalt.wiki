@@ -1,1 +1,1 @@
-# [Language Specifications](https://github.com/Michael2109/cobalt/wiki/Language-Specification)
+# [Language Specifications](https://github.com/Michael2109/cobalt/wiki/Language-Specifications)
