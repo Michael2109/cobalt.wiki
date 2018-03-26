@@ -6,7 +6,7 @@
 
 4. Basic Declarations and Definitions
 
-5 Classes and Objects
+5. Classes and Objects
 
 
 #### Basic Features
