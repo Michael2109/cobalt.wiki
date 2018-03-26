@@ -1,6 +1,6 @@
 ### Single line comment
 ```
--- This is a single line comment
+# This is a single line comment
 ```
 ### Multiline comment
 ```
@@ -14,17 +14,19 @@
  * Class Description
  * @param nameInit The persons name
  */
- class Person(nameInit:String):
+class Person(nameInit: String)
     
-    /** The age of the person **/
-    var name:String = nameInit
+/** The age of the person **/
+public
+  val name:String = nameInit
     
-    /**
-     * Creates a greeting method for a perso
-     *
-     * @param otherPerson The person to greet
-     * @return the greeting message
-     */
-     def greet(otherPerson:String) <- String:
-         "Hello $otherPerson"
+/**
+* Creates a greeting method for a perso
+*
+* @param otherPerson The person to greet
+* @return the greeting message
+*/
+greet :: String -> String
+greet otherPerson = 
+  "Hello $otherPerson"
 ```
