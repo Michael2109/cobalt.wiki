@@ -1,15 +1,3 @@
-1. Lexical Syntax
-
-2. Identifiers, Names and Scopes
-
-3. Types
-
-4. Basic Declarations and Definitions
-
-5. Classes and Objects
-
-
-#### Basic Features
 * [Package][package]
 * [Imports][imports] 
 * [Comments and Documentation][commentsAndDocumentation]  
@@ -69,6 +57,7 @@
 [other]: https://github.com/Michael2109/JVM-Compiler/wiki/Other
 [thoughtsAndIdeas]: https://github.com/Michael2109/JVM-Compiler/wiki/Thoughts-And-Ideas
 
+#### Functional Features
 [partialApplication]: https://github.com/Michael2109/JVM-Compiler/wiki/Partial-Application
 [anonymousFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Anonymous-Functions
 [higherOrderFunctions]: https://github.com/Michael2109/JVM-Compiler/wiki/Higher-Order-Functions
