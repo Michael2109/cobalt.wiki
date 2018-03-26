@@ -35,7 +35,7 @@ Useful for regular expressions instead of having to escape single or double quot
 var example:String = /Example String/
 ```
 ### Special Characters
-To ascape special characters use "\"   
+To escape special characters use "\"   
 ```
 "\"Something\""
 ```
