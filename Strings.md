@@ -1,8 +1,8 @@
-###Double quoted String  
+### Double quoted String  
 ```
 "This is a double quoted String"  
 ```
-###Triple single quoted String (To be discussed)
+### Triple single quoted String (To be discussed)
 Instead of having to separate a String out like so
 ```
 "Multiple lines" +
@@ -17,7 +17,7 @@ are treated
 as one
 '''
 ```
-###String interpolation   
+### String interpolation   
 To make the code more readable and require less typing variables could be included inside the string and the compiler do all of the work.    
 ```
 var x : int = 5
@@ -29,12 +29,12 @@ If outputting a variable within a class
 var y : Example = new Example
 var s : String = "y = ${y.someVar}"
 ```
-###Slashy Strings
+### Slashy Strings
 Useful for regular expressions instead of having to escape single or double quotes   
 ```
 var example:String = /Example String/
 ```
-###Special Characters
+### Special Characters
 To ascape special characters use "\"   
 ```
 "\"Something\""
