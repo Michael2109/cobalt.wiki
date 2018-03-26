@@ -12,16 +12,22 @@ import compiler.block.ifs.IfBlock
 
 class MyCode(xx:int, yy:int):
 
+public:
+  method1
 
-public
+  static: 
+    main
+
+private:
+  privateMethod
+
+
 method1 : Int -> void
 method1 x = 
   while (x < 10)
     print("Hello World!!!")
     x += 1
 
-
-public
 main : Array[String] -> void
 main args:
   val z: int = 10
@@ -35,7 +41,7 @@ main args:
   myCode.method1(y)
 
 
-private
+
 privateMethod : Int -> void
 privateMethod y
   val yy: int = 10
