@@ -15,18 +15,12 @@ this() : this(42)
 this(a:Int = 5, b:Int = 10)
   this.a = a  # a = 42
   this.b = b  # b = 10
-```
-Immutable method to replace and simplify this. 
-```
-class MyClass(a:Int, b:Int)
-    println("a=" + a + " b=" + b)
-```
-
 
 # Function definition
 Functions can have default values.  
 ```
-functionName(x: int = 5): ReturnType = 
+functionName : Int -> ReturnType
+functionName (x = 5) = 
     // doSomething
 ```
 Functions automatically return "this" if no type is entered. This would be useful for builders as a reference to the class is always returned. 
@@ -37,7 +31,7 @@ functionName =
 ```
 # Create an instance of an object
 ```
-example:MyClass = new MyClass()
+val example: MyClass = new MyClass(arg1, arg2)
 ```
 # Method calls
 Methods with no parameters don't require parenthesis
