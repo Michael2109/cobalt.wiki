@@ -4,16 +4,17 @@ Mutable as mutability will be being supported.
 ```
 class MyClass
     
-    mutable a, b:int
+private 
+  var a, b:Int
     
-    // Constructor
-    MyClass() : this(42)
-        print("Constructor")
+# Constructor
+this() : this(42)
+  print("Constructor")
     
-    // Overloading a constructor and including default values
-    MyClass(a:int = 5, b:int = 10):
-        this.a = a  //a = 42
-        this.b = b  // b = 10
+# Overloading a constructor and including default values
+this(a:Int = 5, b:Int = 10)
+  this.a = a  # a = 42
+  this.b = b  # b = 10
 ```
 Immutable method to replace and simplify this. 
 ```
