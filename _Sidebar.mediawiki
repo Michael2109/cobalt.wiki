@@ -2,4 +2,3 @@
 * new heading
 ** portal-url|portal
 ** https://github.com/Michael2109/cobalt/wiki/Language-Specifications|Language Specification
-** http://www.mediawiki.org|MediaWiki home
