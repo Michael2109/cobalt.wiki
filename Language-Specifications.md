@@ -1,3 +1,14 @@
+1. Lexical Syntax
+
+2. Identifiers, Names and Scopes
+
+3. Types
+
+4. Basic Declarations and Definitions
+
+5 Classes and Objects
+
+
 #### Basic Features
 * [Package][package]
 * [Imports][imports] 
